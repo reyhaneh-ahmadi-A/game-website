@@ -585,6 +585,16 @@ contact Start
     height: 65px;
     border-radius: 15px;
 }
+.contact_btn2{
+    border: #4d4d4d solid 1px;
+    border-radius: 15px;
+    height: 70px;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background-color: #333333;
+    font-size: x-large;
+}
 .subject {
     height: 180px;
     border-radius: 15px;
@@ -615,8 +625,9 @@ contact Start
     gap: 20px;
 }
 .contact_icon {
-    font-size: 20px;
+    font-size: 25px;
     margin-top: 30px;
+    color: #c92432;
 }
 
 .contact_box2{
