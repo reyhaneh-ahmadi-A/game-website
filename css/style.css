@@ -385,6 +385,7 @@ booking Start
 }
 .device_options{
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
     margin-bottom: 22px;
 }
@@ -536,6 +537,9 @@ booking Start
     }
     .device_btn{
         font-size: 10px !important;
+    }
+    .booking_box input{
+        margin-bottom: 0px;
     }
 
 }
