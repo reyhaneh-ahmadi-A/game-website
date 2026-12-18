@@ -30,13 +30,13 @@
                 <div class="col-6">
                     <ul class="nav nav-underline">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">صفحه اصلی</a>
+                            <a class="nav-link" aria-current="page" href="#">صفحه اصلی</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="about-us.html">درباره ما</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="contact-us.html">تماس با ما</a>
+                            <a class="nav-link active" href="contact-us.html">تماس با ما</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="blog.html">وبلاگ</a>
@@ -90,7 +90,9 @@
                     باشد.</h5>
 
                 <div class="single_latest_post contact_box">
-                    <i class="bi bi-telephone"></i>
+                    <div class="icon_box">
+                        <i class="bi bi-telephone contact_icon2"></i>
+                    </div>
                     <div class="single_blog_content">
                         <h6>شماره تماس مستقیم</h6>
                         <span class="bold">09123456789</span>
@@ -99,7 +101,9 @@
 
 
                 <div class="single_latest_post contact_box">
-                    <i class="bi bi-envelope"></i>
+                    <div class="icon_box">
+                        <i class="bi bi-envelope contact_icon2"></i>
+                    </div>
                     <div class="single_blog_content">
                         <h6>پست الکترونیک پشتیبانی</h6>
                         <span class="bold">support@nexora.ir</span>
@@ -108,7 +112,9 @@
 
 
                 <div class="single_latest_post contact_box">
-                    <i class="bi bi-clock"></i>
+                    <div class="icon_box">
+                        <i class="bi bi-clock  contact_icon2"></i>
+                    </div>
                     <div class="single_blog_content ">
                         <h6>ساعات کاری باشگاه </h6>
                         <span class="bold">همه روزه 00 : 10 تا 00 : 24</span>
@@ -136,15 +142,20 @@
                                     placeholder="نام شما...">
                             </div>
                             <div class="m_top contact_input contact_input2">
-                                <label for="exampleFormControlInput" class="form-label mb-2"> ایمیل</label>
-                                <input type="text" class="form-control" id="exampleFormControlInput"
-                                    placeholder="ایمیل شما...">
-                                <label for="exampleFormControlInput" class="form-label mb-2"> موضوع</label>
-                                <input type="text" class="form-control" id="exampleFormControlInput"
-                                    placeholder="موضوع ...">
+
+                                <div class="mb-3">
+                                    <label for="email" class="form-label contact_input ">ایمیل</label>
+                                    <input type="email" class="form-control" id="email" placeholder="ایمیل شما...">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">موضوع</label>
+                                    <input type="text" class="form-control" id="subject" placeholder="موضوع ...">
+                                </div>
+
                             </div>
                             <div class="m_top contact_input">
-                                <label for="exampleFormControlInput" class="form-label mb-2">متن پیام</label>
+                                <label for="exampleFormControlInput" class="form-label">متن پیام</label>
                                 <textarea type="text" rows="5" class="form-control subject" id="exampleFormControlInput"
                                     placeholder="پیام شما ..."></textarea>
                                 <div class="d-grid gap-2">
@@ -159,18 +170,18 @@
 
 
             <div class="row col-12 contact_box2">
-                <div class="col-8">
-                <h6 class="section_more_info">نشانی حضوری باشگاه</h6>
-                <h3 class="section_title">کافه گیم و آرنای ورزش‌های الکترونیک نکسورا — شعبه مرکزی</h3>
-                <h5 class="contact_us_desc">ایران، قم، بلوار شهید صدوقی، نبش کوچه ۱۴، مجتمع نکسورا</h5>
+                <div class="col-8 ">
+                    <h6 class="section_more_info">نشانی حضوری باشگاه</h6>
+                    <h3 class="section_title">کافه گیم و آرنای ورزش‌های الکترونیک نکسورا — شعبه مرکزی</h3>
+                    <h5 class="contact_us_desc">ایران، قم، بلوار شهید صدوقی، نبش کوچه ۱۴، مجتمع نکسورا</h5>
                 </div>
                 <div class="col-4 contact_btn2 section_title">
                     <a href="#" class="">
-                        <i class="bi bi-sign-turn-right contact_icon fs-5 text-danger me-3"></i>    مسیریابی و رزرو حضوری
+                        <i class="bi bi-sign-turn-right contact_icon fs-5 text-danger me-3"></i> مسیریابی و رزرو حضوری
                     </a>
                 </div>
             </div>
-    
+
 
             <!-- =========================
          footer Start
