@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexora Blog</title>
+    <!-- bootstrap icons css -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
     <!-- bootstarp -->
     <link rel="stylesheet" href="css/bootstrap.css">
     <!-- style css -->
@@ -12,376 +14,455 @@
 </head>
 
 <body>
-    <div class="container">
         <!-- =========================
          header Start
-        ===========================-->
-        <header>
-            <div class="row align-items-center">
-                <div class="col-3">
-                    <h1>Nexora</h1>
-                    <!-- <img src="img/logo.png" alt="site logo" class="header_logo"> -->
+    ===========================-->
+    <div class="header_stick">
+        <div class="custom_container">
+            <header>
+                <div class="row head_row">
+                    <div class="col-6 md:col-6 xl:col-2">
+                        <img src="img/logo.png" alt="site logo" class="header_logo">
+                    </div>
+                    <div class="col-6 md:col-6 xl:col:7">
+                        <ul class="nav nav-underline desktop_nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">صفحه اصلی</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about-us.html">درباره ما</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact-us.html">تماس با ما</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">وبلاگ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="single-blog.html">وبلاگ تکی</a>
+                            </li>
+                        </ul>
+                        <!-- mobile menu start -->
+                        <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark"
+                            aria-labelledby="navbarToggleExternalContentLabel">
+                            <div class="drawer-header">
+                                <h5 class="drawer-title" id="navbarToggleExternalContentLabel">
+                                    <img src="img/logo.png" alt="">
+                                </h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="drawer-body">
+                                <ul class="mobile_menu">
+                                    <li class="mobile_m_item"><a href="index.html">صفحه اصلی</a></li>
+                                    <li class="mobile_m_item"><a href="about-us.html">درباره ما</a></li>
+                                    <li class="mobile_m_item"><a href="contact-us.html">تماس با ما</a></li>
+                                    <li class="mobile_m_item"><a href="blog.html">وبلاگ</a></li>
+                                    <li class="mobile_m_item"><a href="single-blog.html">وبلاگ تکی</a></li>
+                                </ul>
+                            </div>
+                        </dialog>
+                        <nav class="navbar bg-body mobile_menu_btn" data-bs-theme="dark">
+                            <div class="container-fluid">
+                                <div class="mobile_menu_account">
+                                    <a href="account.html" class="user_icon">
+                                        <i class="bi bi-person"></i>
+                                    </a>
+                                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                                        data-bs-target="#navbarToggleExternalContent"
+                                        aria-controls="navbarToggleExternalContent" aria-label="Toggle navigation">
+                                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </nav>
+                        <!-- end of mobile menu -->
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-3 text-end desktop_actions">
+                        <a href="#" class="header_icon help_icon">
+                            <i class="bi bi-question-circle"></i> راهنمایی
+                        </a>
+                        <button type="button" class="header_icon full_red_btn">
+                            <i class="bi bi-person"></i>
+                            حساب کاربری
+                        </button>
+                    </div>
                 </div>
-                <div class="col-6">
-                    <ul class="nav nav-underline">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">صفحه اصلی</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about-us.html">درباره ما</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact-us.html">تماس با ما</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="blog.html">وبلاگ</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="single-blog.html">وبلاگ تکی</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-3">
-                    <a href="#" class="header_help">
-                        <img src="img/icons8-info.svg" alt=""> راهنمایی
-                    </a>
-                    <button type="button" class="btn-solid theme-danger account_header btn_red">
-                        <img src="img/icons8-test-account-64.png" alt="">
-                        حساب کاربری
-                    </button>
-                </div>
-            </div>
-        </header>
+            </header>
+        </div>
     </div>
     <!-- =========================
          Hero section Start
         ===========================-->
-    <div class="pages_hero">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 pages_content">
-                    <h1 class="hero_title">وبلاگ ما</h1>
-                    <h5 class="hero_desc">ما تیمی از عاشقان گیم هستیم؛ جایی برای هیجان، رقابت و تجربه‌های متفاوت!
-                    </h5>
+    <div class="pages_hero_section">
+        <div class="custom_container">
+            <div class="row blog_row">
+                 <div class="lg:col-8">
+                    <div class="blog_hero_content">
+                        <span class="hero_pre_head">
+                                <i class="bi bi-circle-fill"></i>
+                                باشگاه گیمینگ و تورنومنت های حرفه ای نکسورا
+                            </span>
+                        <h1 class="hero_title">وبلاگ تخصصی گیمینگ</h1>
+                        <p class="hero_desc">
+                            جدیدترین مقالات آموزشی، تحلیل تورنمنت‌ها،
+                            معرفی بازی‌های چندنفره و راهنمای تجهیزات حرفه‌ای
+                        </p>
+                        <div class="blog_categories">
+                            <a href="#" class="active">همه مقالات</a>
+                            <a href="#" class="hover_red">تورنمنت‌ها</a>
+                            <a href="#" class="hover_red">راهنمای حرفه‌ای</a>
+                            <a href="#" class="hover_red">تجهیزات و کافه گیم</a>
+                            <a href="#" class="hover_red">بازی‌های چندنفره</a>
+                        </div>
+                    </div>
                 </div>
+                <!-- search -->
+                <div class="lg:col-4">
+                    <div class="blog_search">
+                        <input type="text" placeholder="جستجو در مقالات...">
+                        <i class="bi bi-search"></i>
+                    </div>
+                </div>
+               
             </div>
         </div>
     </div>
     <!-- =========================
          cards section Start
         ===========================-->
-    <div class="container blog_section">
-        <div class="row">
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog1.jpg" class="card-img-top" alt="blog image">
-                    </div>
+    <div class="custom_container blog_section">
+        <div class="row gap-10">
+            <div class="col-12">
+                <div class="featured_blog">
+                    <div class="row inner_top_row">
+                         <div class="col-12 lg:col-6">
+                            <div class="featured_image">
+                                <img src="img/blog/bolg_top.jpg" alt="چطور در تورنمنت‌های آنلاین گیمینگ شرکت کنیم؟">
+                            </div>
+                        </div>
+                        <div class="col-12 lg:col-6">
+                             <div class="featured_info">
+                                <div class="blog_meta">
+                                    <span class="hero_pre_head">مقاله ویژه . تورنمنت‌</span>
+                                    <span class="date">۲۶ آبان ۱۴۰۵</span>
+                                </div>
 
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
-                    </div>
+                                <h2 class="section_title">
+                                    چطور در تورنمنت‌های آنلاین گیمینگ شرکت کنیم و برنده شویم؟
+                                </h2>
+                                <p class="section_desc">
+                                    آشنایی با نحوه ثبت‌نام در لیگ‌های معتبر،
+                                    قوانین مسابقات تیمی، انتخاب نقش مناسب
+                                    و نکات کلیدی آمادگی ذهنی و فنی.
+                                </p>
+                                <div class="featured_footer">
+                                    <div class="author">
+                                        <img src="img/playerCard1.webp" alt="نویسنده">
+                                        <div>
+                                            <h5>آرمین راد</h5>
+                                            <span>سردبیر ورزش‌های الکترونیکی</span>
+                                        </div>
+                                    </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">کافه گیم چیست ؟</h4>
-                        <p class="card-text">معرفی کافه گیم، امکانات، فضای رقابتی و تجربه بازی گروهی.</p>
-
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
-                        </a>
+                                    <a href="#" class="blog_btn">
+                                        مطالعه مقاله 
+                                        <i class="bi bi-arrow-left"></i>
+                                    </a>
+                                </div>
+                             </div>
+                        </div>
                     </div>
-                </section>
-            </div>
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog2.jpg" class="card-img-top" alt="blog image">
-                    </div>
-
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
-                    </div>
-
-                    <div class="card-body">
-                        <h4 class="card-title">اجاره کنسول بازی؛ تجربه بازی بدون هزینه خرید</h4>
-                        <p class="card-text">مزایا، شرایط اجاره و نکاتی که قبل از اجاره باید بدانید.</p>
-
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
-                        </a>
-                    </div>
-                </section>
-            </div>
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card">
-                    <div class="img_hover_overflow"> 
-                        <img src="img/blog3.jpg" class="card-img-top" alt="blog image">
-                    </div>
-
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
-                    </div>
-
-                    <div class="card-body">
-                        <h4 class="card-title">چطور در تورنمنت‌های آنلاین گیمینگ شرکت کنیم؟ ؟</h4>
-                        <p class="card-text">نحوه ثبت‌نام، قوانین مسابقات و آمادگی برای رقابت</p>
-
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
-                        </a>
-                    </div>
-                </section>
+                </div>
             </div>
         </div>
-        <div class="row">
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card second">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog5.jpg" class="card-img-top" alt="blog image">
-                    </div>
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
+         <div class="row blog_cards">
+            <!-- fist card -->
+             <div class="col-12 md:col-6 xl:col-4">
+                <div class="blog_card">
+                    <div class="blog_card_image">
+                        <img src="img/blog/blog-1.png" alt="راهنمای تجهیزات گیمینگ">
                     </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">راهنمای رزرو اتاق و جایگاه در کافه گیم</h4>
-                        <p class="card-text">چرا رزرو قبلی مهم است و چطور جای مناسب برای بازی انتخاب کنیم؟</p>
+                    <div class="blog_card_info">
+                        <div class="blog_meta">
+                            <span>تجهیزات</span>
+                            <span>۲۴ آبان ۱۴۰۵</span>
+                        </div>
 
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
+                        <h3>۷ نکته برای حرفه‌ای‌تر شدن در بازی‌های رقابتی</h3>
+
+                        <p>
+                            تمرین هدفمند، تنظیم دقیق حساسیت موس،
+                            شناخت نقشه‌ها و بهبود عملکرد تیمی.
+                        </p>
+
+                        <a href="#" class="blog_btn">
+                            ادامه مطلب
+                            <i class="bi bi-arrow-left"></i>
                         </a>
                     </div>
-                </section>
+                </div>
             </div>
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card second">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog6.jpg" class="card-img-top" alt="blog image">
-                    </div>
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
+            <!-- second card -->
+              <div class="col-12 md:col-6 xl:col-4">
+                <div class="blog_card">
+                    <div class="blog_card_image">
+                        <img src="img/blog/blog-2.png" alt="بهترین بازی‌های چندنفره">
                     </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">۷ نکته برای حرفه‌ای‌تر شدن در بازی‌های رقابتی</h4>
-                        <p class="card-text">تمرین، تمرکز، شناخت نقشه‌ها و بهبود عملکرد در مسابقات.</p>
+                    <div class="blog_card_info">
+                        <div class="blog_meta">
+                            <span>چند نفره</span>
+                            <span>۲۱ آبان ۱۴۰۵</span>
+                        </div>
 
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
+                        <h3>بهترین بازی‌های چندنفره و Co-op برای رقابت با دوستان</h3>
+
+                        <p>
+                            معرفی بهترین عناوین کنسول و کامپیوتر
+                            برای تجربه گروهی.
+                        </p>
+
+                        <a href="#" class="blog_btn">
+                            ادامه مطلب
+                            <i class="bi bi-arrow-left"></i>
                         </a>
                     </div>
-                </section>
+                </div>
             </div>
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card second">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog7.jpg" class="card-img-top" alt="blog image">
-                    </div>
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
+            <!-- third card -->
+              <div class="col-12 md:col-6 xl:col-4">
+                <div class="blog_card">
+                    <div class="blog_card_image">
+                        <img src="img/blog/blog-3.png" alt="راهنمای انتخاب تجهیزات">
                     </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">بهترین بازی‌های چندنفره برای رقابت با دوستان</h4>
-                        <p class="card-text">معرفی بازی‌های مناسب دورهمی و رقابت دوستانه.</p>
+                    <div class="blog_card_info">
+                        <div class="blog_meta">
+                            <span>تجهیزات</span>
+                            <span>۲۴ آبان ۱۴۰۵</span>
+                        </div>
 
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
+                        <h3>راهنمای انتخاب تجهیزات گیمینگ مناسب سطح شما در ابتدا</h3>
+
+                        <p>
+                            هر آنچه برای انتخاب تجهیزات مناسب
+                            نیاز دارید.
+                        </p>
+
+                        <a href="#" class="blog_btn">
+                            ادامه مطلب
+                            <i class="bi bi-arrow-left"></i>
                         </a>
                     </div>
-                </section>
+                </div>
             </div>
-        </div>
-        <div class="row">
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card second">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog8.jpg" class="card-img-top" alt="blog image">
-                    </div>
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
+            <!-- fourth card -->
+              <div class="col-12 md:col-6 xl:col-4">
+                <div class="blog_card">
+                    <div class="blog_card_image">
+                        <img src="img/blog/blog-4.png" alt="دنیای واقعیت مجازی">
                     </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">از یک گیمر معمولی تا قهرمان مسابقات؛ مسیر پیشرفت</h4>
-                        <p class="card-text">برنامه تمرینی، شرکت در رقابت‌ها و پیشرفت مهارت‌ها.</p>
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
+                    <div class="blog_card_info">
+                        <div class="blog_meta">
+                            <span>راهنما</span>
+                            <span>۱۹ آبان ۱۴۰۵</span>
+                        </div>
+
+                        <h3>آشنایی با برترین بازی‌های واقعیت مجازی</h3>
+
+                        <p>
+                            نگاهی به دنیای جذاب بازی‌های VR
+                            و تجربه‌های جدید.
+                        </p>
+
+                        <a href="#" class="blog_btn">
+                            ادامه مطلب
+                            <i class="bi bi-arrow-left"></i>
                         </a>
                     </div>
-                </section>
+                </div>
             </div>
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card second">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog11.jpg" class="card-img-top" alt="blog image">
-                    </div>
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
+            <!-- fifth card -->
+             <div class="col-12 md:col-6 xl:col-4">
+                <div class="blog_card">
+                    <div class="blog_card_image">
+                        <img src="img/blog/blog-5.png" alt="تنظیمات پلی استیشن">
                     </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">قبل از شرکت در تورنمنت چه بدانیم؟</h4>
-                        <p class="card-text">با قوانین، شرایط ثبت‌نام و نکات مهم مسابقات آنلاین آشنا شو و آماده رقابت
-                            باش.</p>
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
+                    <div class="blog_card_info">
+                        <div class="blog_meta">
+                            <span>راهنما</span>
+                            <span>۱۲ آبان ۱۴۰۵</span>
+                        </div>
+
+                        <h3>تنظیمات طلایی PlayStation 5 برای عملکرد بهتر</h3>
+
+                        <p>
+                            تنظیمات کاربردی برای تجربه بهتر
+                            بازی در کنسول.
+                        </p>
+
+                        <a href="#" class="blog_btn">
+                            ادامه مطلب
+                            <i class="bi bi-arrow-left"></i>
                         </a>
                     </div>
-                </section>
+                </div>
             </div>
-            <!-- single card start -->
-            <div class="col-4">
-                <section class="card blog_card second">
-                    <div class="img_hover_overflow">
-                        <img src="img/blog12.jpg" class="card-img-top" alt="blog image">
-                    </div>
-                    <div class="time_author">
-                        <span>
-                            <img src="img/time-icon.png" alt="time icon">
-                            26 آذر 1405 </span>
-                        <span class="author_span">
-                            <img src="img/icons8-author-32.png" alt="">
-                            توسط ادمین
-                        </span>
+            <!-- sixth card -->
+              <div class="col-12 md:col-6 xl:col-4">
+                <div class="blog_card">
+                    <div class="blog_card_image">
+                        <img src="img/blog/blog-6.png" alt="تورنمنت‌های گیمینگ">
                     </div>
 
-                    <div class="card-body">
-                        <h4 class="card-title">جای بازی خودت رو آنلاین رزرو کن</h4>
-                        <p class="card-text">زمان و جایگاه دلخواهت رو انتخاب کن و بدون معطلی برای یک تجربه جذاب آماده
-                            شو.</p>
-                        <a href="#" class="btn-solid readmore_btn">ادامه مطلب
-                            <img src="img/icons8-double-left-48.png" alt="icon">
+                    <div class="blog_card_info">
+                        <div class="blog_meta">
+                            <span>تورنمنت</span>
+                            <span>۱۶ آبان ۱۴۰۵</span>
+                        </div>
+
+                        <h3>از یک گیمر معمولی تا قهرمان مسابقات</h3>
+
+                        <p>
+                            برنامه تمرینی منظم و مسیر پیشرفت
+                            در تورنمنت‌های محلی.
+                        </p>
+
+                        <a href="#" class="blog_btn">
+                            ادامه مطلب
+                            <i class="bi bi-arrow-left"></i>
                         </a>
                     </div>
-                </section>
+                </div>
             </div>
-        </div>
+         </div>
     </div>
     <!-- =========================
          footer Start
         ===========================-->
-    <div class="container footer text-center">
-        <div class="row align-items-center contact_info">
-            <div class="col-4">
-                <img src="img/icons8-phone-48(1).png" alt="Phone" class="footer_contact_icon">
-                <p class="contact_content">09123456789</p>
-            </div>
-            <div class="col-4">
-                <img src="img/icons8-email-48(1).png" alt="Email" class="footer_contact_icon">
-                <p class="contact_content">AAA@gmail.com</p>
-            </div>
-            <div class="col-4">
-                <img src="img/icons8-location-48(1).png" alt="Location" class="footer_contact_icon">
-                <p class="contact_content">ایران قم</p>
-            </div>
-        </div>
-        <div class="row align-items-center">
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>درباره ما</h4>
-                    <a href="#">داستان ما</a>
-                    <a href="#">ثبت شکایات</a>
-                    <a href="#">تماس با ما</a>
-                    <a href="#">قوانین و مقررات</a>
+    <div class="footer text-center desktop_footer">
+        <div class="custom_container">
+            <div class="row contact_info">
+                <div class="col-4">
+                    <img src="img/icons8-phone-48(1).png" alt="Phone" class="footer_contact_icon">
+                    <p class="contact_content">09123456789</p>
                 </div>
-
-            </div>
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>راهنما</h4>
-                    <a href="#">نحوه ثبت سفارش</a>
-                    <a href="#">آموزش ثبت نام</a>
-                    <a href="#">مدت زمان دریافت سفارش</a>
+                <div class="col-4">
+                    <img src="img/icons8-email-48(1).png" alt="Email" class="footer_contact_icon">
+                    <p class="contact_content">nexora@gmail.com</p>
                 </div>
-
-            </div>
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>دسته بندی محبوب</h4>
-                    <a href="#">گیفت کارت استیم</a>
-                    <a href="#">گیفت کارت پلی استیشن</a>
-                    <a href="#">بازی های موبایل</a>
+                <div class="col-4">
+                    <img src="img/icons8-location-48(1).png" alt="Location" class="footer_contact_icon">
+                    <p class="contact_content">ایران قم</p>
                 </div>
-
             </div>
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>عضویت</h4>
-                    <form class="newsletter">
-                        <input type="email" placeholder="ایمیل خود را وارد کنید ...">
-                        <button type="submit">
-                            <img src="img/icons8-arrow-left-24.png" alt="">
-                        </button>
-                    </form>
+            <div class="row m_top">
+                <div class="col-3">
+                    <img src="img/footer_logo.png" alt="" class="footer_logo">
+                    <p class="footer_desc">
+                        پلتفرم تخصصی گیمینگ، رزرو آنلاین کنسول و سیستم‌های Esports و برگزاری تورنمنت‌های حرفه‌ای در
+                        ایران.
+                    </p>
                 </div>
+                <div class="col-2">
+                    <div class="footer_column">
+                        <h4>درباره ما</h4>
+                        <a href="#">داستان ما</a>
+                        <a href="#">ثبت شکایات</a>
+                        <a href="contact-us.html">تماس با ما</a>
+                        <a href="#">قوانین و مقررات</a>
+                    </div>
 
+                </div>
+                <div class="col-2">
+                    <div class="footer_column">
+                        <h4>راهنما</h4>
+                        <a href="#">نحوه ثبت سفارش</a>
+                        <a href="#">آموزش ثبت نام</a>
+                        <a href="#">مدت زمان دریافت سفارش</a>
+                    </div>
+
+                </div>
+                <div class="col-2">
+                    <div class="footer_column">
+                        <h4>دسته بندی محبوب</h4>
+                        <a href="#">گیفت کارت استیم</a>
+                        <a href="#">گیفت کارت پلی استیشن</a>
+                        <a href="#">بازی های موبایل</a>
+                    </div>
+
+                </div>
+                <div class="col-3">
+                    <div class="footer_column newsletter_section">
+                        <h4>عضویت</h4>
+                        <form class="newsletter">
+                            <input type="email" placeholder="ایمیل خود را وارد کنید ...">
+                            <button type="submit">
+                                <img src="img/icons8-arrow-left-24.png" alt="">
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
             </div>
-        </div>
-        <div class="row">
-            <div class="col-12">
-                <p class="copyright">تمامی حقوق سایت متعلق به کافه گیم نکســورا می باشد .</p>
+            <div class="row">
+                <div class="col-12">
+                    <p class="copyright">تمامی حقوق سایت متعلق به کافه گیم نکســورا می باشد .</p>
+                </div>
             </div>
         </div>
     </div>
+    <!-- mobile footer -->
+    <div class="mobile_footer">
+        <div class="mobile_footer_logo">
+            <img src="img/footer_logo.png" alt="Nexora">
+            <p>پلتفرم تخصصی گیمینگ و رزرو آنلاین</p>
+        </div>
+
+        <div class="mobile_footer_contact">
+            <div>
+                <span>شماره تماس</span>
+                <p>09123456789</p>
+            </div>
+
+            <div>
+                <span>آدرس ایمیل</span>
+                <p>nexora@gmail.com</p>
+            </div>
+
+            <div>
+                <span>موقعیت مکانی</span>
+                <p>ایران، قم</p>
+            </div>
+        </div>
+
+        <div class="mobile_footer_social">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-telegram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+        </div>
+
+        <div class="mobile_footer_links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="blog.html">وبلاگ</a>
+            <a href="about-us.html">درباره ما</a>
+            <a href="contact-us.html">تماس با ما</a>
+        </div>
+
+        <p class="mobile_copyright">
+            تمامی حقوق سایت متعلق به کافه گیم نکــسورا می‌باشد.
+        </p>
+    </div>
+    <!-- jquery -->
+    <script src="js/jquery.js"></script>
     <!-- bootstrap js -->
-    <script src="js/bootstrap.js"></script>
+    <script src="js/bootstrap.js" type="module"></script>
     <!-- main js -->
     <script src="js/main.js"></script>
 </body>
