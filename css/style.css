@@ -681,256 +681,28 @@ Blog page start
     color: #aaa;
     font-size: 14px;
 }
-
-.readmore_btn {
-    color: white;
-    margin: 10px 0px 0px 0px;
-    padding: 10px 15px;
-    background-color: #e53947;
-    font-size: 14px;
-    transition: all 0.3a ease;
-}
-
-.readmore_btn:hover {
-    background-color: #9B0F06;
-}
-
-.readmore_btn img {
-    width: 20px;
-    height: 20px;
-}
-
 /* =================
-Single Blog start
+About Page Start
 ==================*/
-.blog_content {
-    margin-top: 100px;
+  .about-border {
+    border: 2px solid #9b0f06;
+    border-radius: 10px;
 }
-
-.latest_posts,
-.tags_section,
-.follow-us {
-    margin-top: 50px;
-}
-
-.single_latest_post {
-    display: flex;
-    align-items: center;
-}
-
-.single_latest_post {
-    margin: 20px 0px 0px 0px;
-}
-
-.single_latest_post img {
-    width: 100px;
-    height: 100px;
-    border-radius: 15px;
-}
-
-.single_blog_content {
-    margin-right: 18px;
-}
-
-.tags_container a {
-    padding: 10px;
-    background-color: #e53947;
-    border-radius: 15px;
-    margin: 100px 0px 0px 12px;
-}
-
-.social_links {
-    display: flex;
-    margin: 0;
-    padding: 0;
-}
-
-.social_links {
-    margin-top: 20px;
-}
-
-.social_links a {
-    background-color: #1c1c1c;
-    padding: 8px;
-    margin-left: 20px;
-    border-radius: 50%;
-}
-
-.blog_top_tag {
-    background-color: #e53947;
-    padding: 15px 20px;
-    border-radius: 40px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.single_blog {
+.about-img {
     width: 100%;
-    margin: 20px 0px 40px 0px;
+    margin-top: 25px;
+    height: auto;
+    object-fit: contain;
 }
-
-.single_blog_title {
-    margin-top: 50px;
-    font-size: 24px;
-    font-weight: bold;
+.about-icon {
+    width: 80px;
+    height: 80px;
 }
-
-.single_blog_p {
-    color: #aaa;
-    font-size: 16px;
-    line-height: 30px;
-}
-
-.single_blog_checkTitle {
-    font-size: 20px;
-    font-weight: bold;
-}
-
-.single_blog_list {
-    line-height: 40px;
-    padding: 0px;
-    color: #aaa;
-}
-
-.single_blog_list li img {
-    margin-left: 10px;
-}
-
-/*=================
-contact page Start
-==================*/
-.form {
-    padding: 30px;
-    border-radius: 24px;
-    border: 1px solid #4d4d4d;
-    background-color: #1c1c1c;
-    margin-top: 80px;
-    padding-top: 60px;
-    padding-bottom: 100px;
-}
-
-.contact_input input {
-    border-radius: 15px;
-    height: 70px;
-    direction: rtl;
-    text-align: right;
-    background-color: #121417;
-}
-
-.contact_input2 > div {
-    flex: 1;
-    min-width: 0;
-}
-
-.contact_input2 {
-    gap: 10px;
-    display: flex;
-}
-
-.contact_box {
-    background-color: #1c1c1c;
-    border: 1px solid #4d4d4d;
-    border-radius: 15px;
-    padding: 20px;
-
-}
-
-.contact_btn {
-    width: 100%;
-    border-radius: 0%;
-    background-color: #c92432;
-    border-color: #c92432;
-    height: 65px;
-    border-radius: 15px;
-}
-
-.contact_btn2 {
-    border: #4d4d4d solid 1px;
-    border-radius: 15px;
-    height: 70px;
-    width: 300px;
-    margin: auto;
-    padding: 20px;
-    background-color: #333333;
-    font-size: x-large;
-}
-
-.contact_btn2:hover {
-    border-color: #c92432;
-}
-
-.subject {
-    height: 180px;
-    border-radius: 15px;
-    margin-bottom: 30px;
-    background-color: #121417;
-}
-
-.contact_text {
-    margin-top: 200px;
-}
-
-.contact_title {
-    font-family: "yekan bold";
-    color: #c92432;
-}
-
-.contact_us_desc {
-    color: #aaa;
-    line-height: 27px;
-}
-
-.bold {
-    font-size: larger;
-    font-weight: bolder;
-}
-
-.contact_txt {
-    margin-top: 35px;
-}
-
-.contact_icons {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.contact_icon {
-    font-size: 25px;
-    margin-top: 30px;
-    color: #c92432;
-}
-
-.icon_box {
-    width: 50px;
-    height: 50px;
-    border: 2px solid #4d4d4d;
-    border-radius: 15px;
-    background-color: #4d4d4d;
-    padding-top: 10px;
-    display: flex;
-    align-items: center;
+.about-btn {
     justify-content: center;
-}
-
-.contact_icon2 {
-    font-size: 30px;
-}
-
-.contact_box2 {
-    border: 1px solid #4d4d4d;
-    border-radius: 30px;
-    height: 210px;
-    background-color: #1c1c1c;
-    padding: 40px;
-    margin-top: 80px;
-    margin-bottom: 20px;
-}
-
-.contact_box2 h6 {
-    padding-top: 10px;
-}
-
-.contact_box2 h3 {
+    text-align: center;
+    align-items: center;
     padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: 'Yekan Bakh FaNum Hairline'
 }
