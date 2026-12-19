@@ -12,59 +12,90 @@
 </head>
 
 <body>
-    <div class="container">
-        <!-- =========================
+   <!-- =========================
          header Start
-        ===========================-->
-        <header>
-            <div class="row align-items-center">
-                <div class="col-3">
-                    <h1>Nexora</h1>
-                    <!-- <img src="img/logo.png" alt="site logo" class="header_logo"> -->
+    ===========================-->
+    <div class="header_stick">
+        <div class="custom_container">
+            <header>
+                <div class="row head_row">
+                    <div class="col-6 md:col-6 xl:col-2">
+                        <img src="img/logo.png" alt="site logo" class="header_logo">
+                    </div>
+                    <div class="col-6 md:col-6 xl:col:7">
+                        <ul class="nav nav-underline desktop_nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">صفحه اصلی</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about-us.html">درباره ما</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact-us.html">تماس با ما</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">وبلاگ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="single-blog.html">وبلاگ تکی</a>
+                            </li>
+                        </ul>
+                        <!-- mobile menu start -->
+                        <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark"
+                            aria-labelledby="navbarToggleExternalContentLabel">
+                            <div class="drawer-header">
+                                <h5 class="drawer-title" id="navbarToggleExternalContentLabel">
+                                    <img src="img/logo.png" alt="">
+                                </h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="drawer-body">
+                                <ul class="mobile_menu">
+                                    <li class="mobile_m_item"><a href="index.html">صفحه اصلی</a></li>
+                                    <li class="mobile_m_item"><a href="about-us.html">درباره ما</a></li>
+                                    <li class="mobile_m_item"><a href="contact-us.html">تماس با ما</a></li>
+                                    <li class="mobile_m_item"><a href="blog.html">وبلاگ</a></li>
+                                    <li class="mobile_m_item"><a href="single-blog.html">وبلاگ تکی</a></li>
+                                </ul>
+                            </div>
+                        </dialog>
+                        <nav class="navbar bg-body mobile_menu_btn" data-bs-theme="dark">
+                            <div class="container-fluid">
+                                <div class="mobile_menu_account">
+                                    <a href="account.html" class="user_icon">
+                                        <i class="bi bi-person"></i>
+                                    </a>
+                                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                                        data-bs-target="#navbarToggleExternalContent"
+                                        aria-controls="navbarToggleExternalContent" aria-label="Toggle navigation">
+                                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </nav>
+                        <!-- end of mobile menu -->
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-3 text-end desktop_actions">
+                        <a href="#" class="header_icon help_icon">
+                            <i class="bi bi-question-circle"></i> راهنمایی
+                        </a>
+                        <button type="button" class="header_icon full_red_btn">
+                            <i class="bi bi-person"></i>
+                            حساب کاربری
+                        </button>
+                    </div>
                 </div>
-                <div class="col-6">
-                    <ul class="nav nav-underline">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">صفحه اصلی</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about-us.html">درباره ما</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact-us.html">تماس با ما</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="blog.html">وبلاگ</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="single-blog.html">وبلاگ تکی</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-3">
-                    <a href="#" class="header_help">
-                        <img src="img/icons8-info.svg" alt=""> راهنمایی
-                    </a>
-                    <button type="button" class="btn-solid theme-danger account_header btn_red">
-                        <img src="img/icons8-test-account-64.png" alt="">
-                        حساب کاربری
-                    </button>
-                </div>
-            </div>
-        </header>
+            </header>
+        </div>
     </div>
     <!-- =========================
          Hero section Start
         ===========================-->
-    <div class="pages_hero">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 pages_content">
-                    <h1 class="hero_title">وبلاگ ما</h1>
-                    <h5 class="hero_desc">ما تیمی از عاشقان گیم هستیم؛ جایی برای هیجان، رقابت و تجربه‌های متفاوت!
-                    </h5>
-                </div>
-            </div>
+    <div class="pages_hero_section">
+        <div class="custom_container">
+            .article
         </div>
     </div>
     <!-- =========================
