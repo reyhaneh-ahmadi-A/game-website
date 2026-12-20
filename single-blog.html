@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexora Blog</title>
+    <title>Nexora Single Blog</title>
+    <!-- bootstrap icons css -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
     <!-- bootstarp -->
     <link rel="stylesheet" href="css/bootstrap.css">
     <!-- style css -->
@@ -12,7 +14,7 @@
 </head>
 
 <body>
-   <!-- =========================
+    <!-- =========================
          header Start
     ===========================-->
     <div class="header_stick">
@@ -95,151 +97,268 @@
         ===========================-->
     <div class="pages_hero_section">
         <div class="custom_container">
-            .article
+            <div class="article_breadcrumb">
+                <a href="#">صفحه اصلی</a>
+                <span>/</span>
+                <a href="#">وبلاگ</a>
+                <span>/</span>
+                <a href="#" class="breadcrumb_active">
+                    راهنمای تنظیمات مانیتور 240Hz
+                </a>
+            </div>
+            <div class="article_info">
+                <div class="article_category">
+                    راهنمای حرفه‌ای
+                </div>
+                <div class="article_meta">
+
+                    <div class="meta_item">
+                        <i class="bi bi-clock"></i>
+                        <span>۷ دقیقه مطالعه</span>
+                    </div>
+
+                    <div class="meta_item">
+                        <i class="bi bi-calendar3"></i>
+                        <span>۲۴ آبان ۱۴۰۵</span>
+                    </div>
+
+                    <div class="meta_item">
+                        <i class="bi bi-eye"></i>
+                        <span>۲,۴۸۰ بازدید</span>
+                    </div>
+                </div>
+            </div>
+            <h1 class="hero_title">
+                راهنمای جامع تنظیمات مانیتور 240Hz و
+            </h1>
+            <div class="article_divider"></div>
+            <div class="row article_bottom">
+                <div class="lg:col-6 col-12">
+                    <div class="article_author">
+                        <div class="author_avatar">
+                            <img src="img/playertwo.jpg" alt="آرمین">
+                        </div>
+                        <div class="author_details">
+                            <h4>آرمین</h4>
+                            <p>
+                                کاپیتان تیم تکسورا و تحلیلگر ورزش‌های الکترونیک
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-6 col-12">
+                    <div class="article_actions">
+                        <button class="article_action like_button">
+                            <span>۱۲۸</span>
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <button class="article_action save_button">
+                            <span>ذخیره مقاله</span>
+                            <i class="bi bi-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
+    </div>
     </div>
     <!-- =========================
          blog content Start
         ===========================-->
-    <div class="container blog_content">
-        <div class="row gx-12">
-            <div class="col-8">
-                <span class="blog_top_tag">
-                    رنکینک جدید
-                </span>
-                <h3 class="single_blog_title">
-                    چطور در تورنمنت‌های آنلاین گیمینگ شرکت کنیم؟
-                </h3>
-                <p class="single_blog_p">اگر به بازی‌های ویدیویی علاقه دارید و دوست دارید مهارت خود را در برابر سایر
-                    بازیکنان به چالش بکشید،
-                    شرکت در تورنمنت‌های آنلاین گیمینگ می‌تواند تجربه‌ای هیجان‌انگیز برای شما باشد. امروزه مسابقات متنوعی
-                    در بازی‌های مختلف برگزار می‌شوند که بازیکنان با سطح مهارت‌های متفاوت می‌توانند در آن‌ها شرکت کنند،
-                    رتبه کسب کنند و حتی جوایز ارزشمندی به دست بیاورند.</p>
-                <img src="img/single_blog5.jpg" alt="blog" class="single_blog">
-                <p class="single_blog_p">اولین قدم برای ورود به مسابقات گیمینگ، انتخاب بازی‌ای است که به آن علاقه دارید
-                    و در آن مهارت کافی
-                    دارید. بهتر است به‌جای شرکت در مسابقات بازی‌های مختلف، ابتدا روی یک بازی تمرکز کنید و مهارت خود را
-                    در آن افزایش دهید.
+    <div class="custom_container">
+        <div class="row article_layout">
+            <div class="lg:col-8 col-12">
+                <div class="article_main">
+                    <div class="article_hero">
+                        <img src="img/blog/pexels-3.jpg" alt="تجهیزات مانیتور و موس گیمینگ">
+                    </div>
+                    <div class="article_content">
+                        <div class="content_heading">
+                            <h2>چرا تنظیمات مانیتور در بازی‌های رقابتی مهم است؟</h2>
+                        </div>
 
-                    بازی‌هایی مانند FIFA و EA Sports FC، Call of Duty، PUBG، Fortnite، Valorant و Counter-Strike 2 از
-                    جمله عناوین محبوب در دنیای مسابقات آنلاین هستند. انتخاب بازی مناسب به سلیقه، پلتفرم مورد استفاده و
-                    میزان تجربه شما بستگی دارد.</p>
-                <p class="single_blog_p">بعد از انتخاب بازی، باید مسابقاتی را پیدا کنید که امکان ثبت‌نام در آن‌ها را
-                    داشته باشید. بسیاری از
-                    پلتفرم‌های گیمینگ و برگزارکنندگان مسابقات، رویدادهای خود را به‌صورت آنلاین اعلام می‌کنند.
+                        <p class="article_paragraph">
+                            در بازی‌های رقابتی مثل Valorant و CS2، سرعت واکنش
+                            و دقت بازیکن اهمیت بسیار زیادی دارد. تنظیمات درست
+                            مانیتور و موس می‌تواند تجربه بازی را به شکل قابل
+                            توجهی بهبود دهد و باعث عملکرد بهتر شما شود.
+                        </p>
 
-                    هنگام انتخاب تورنمنت بهتر است به زمان ثبت‌نام، ظرفیت شرکت‌کنندگان، قوانین مسابقه، جوایز و سطح رقابت
-                    توجه کنید. همچنین بررسی اعتبار برگزارکننده اهمیت زیادی دارد تا با مسابقات غیرمعتبر یا تبلیغات جعلی
-                    روبه‌رو نشوید.
-                    ۳. ثبت‌نام و ساخت حساب کاربری
-                    برای شرکت در بیشتر تورنمنت‌ها باید در سایت یا پلتفرم برگزارکننده حساب کاربری بسازید. معمولاً
-                    اطلاعاتی مانند نام کاربری، ایمیل، شناسه بازی و در مسابقات تیمی، مشخصات هم‌تیمی‌ها از شما درخواست
-                    می‌شود.
+                        <p class="article_paragraph">
+                            استفاده از مانیتورهای با نرخ نوسازی بالا، در کنار
+                            تنظیمات مناسب سیستم، به شما کمک می‌کند حرکات را
+                            روان‌تر مشاهده کنید و کنترل بیشتری روی بازی داشته باشید.
+                        </p>
 
-                    قبل از نهایی کردن ثبت‌نام، قوانین مسابقه را با دقت مطالعه کنید تا از شرایط حضور، محدودیت‌های احتمالی
-                    و نحوه برگزاری رقابت مطلع شوید.</p>
-                <h5 class="single_blog_checkTitle">نکاتی که قبل از شرکت در تورنمنت باید بدانید</h5>
-                <ul class="single_blog_list">
-                    <li>
-                        <img src="img/icons8-checkmark-26.png" alt="">
-                        برای شروع، تورنمنت‌های رایگان و دوستانه را انتخاب کنید.
-                    </li>
-                    <li>
-                        <img src="img/icons8-checkmark-26.png" alt="">
-                        از پرداخت هزینه به برگزارکنندگان ناشناس خودداری کنید.
-                    </li>
-                    <li>
-                        <img src="img/icons8-checkmark-26.png" alt="">
-                        اطلاعات حساب کاربری و رمز عبور خود را در اختیار دیگران قرار ندهید.
-                    </li>
-                    <li>
-                        <img src="img/icons8-checkmark-26.png" alt="">
-                        قوانین مربوط به تقلب و استفاده از نرم‌افزارهای جانبی را جدی بگیرید.
-                    </li>
-                    <li>
-                        <img src="img/icons8-checkmark-26.png" alt="">
-                        فقط در مسابقاتی شرکت کنید که با سطح مهارت شما تناسب دارند.
-                    </li>
-                </ul>
+                        <div class="content_heading">
+                            <h2>۱. تنظیم نرخ نوسازی مانیتور روی 240Hz</h2>
+                        </div>
+
+                        <p class="article_paragraph">
+                            برای استفاده از تمام ظرفیت مانیتور، ابتدا باید
+                            مطمئن شوید نرخ نوسازی آن در تنظیمات ویندوز روی
+                            بالاترین مقدار پشتیبانی‌شده قرار گرفته است.
+                        </p>
+                        <div class="gold_key">
+                            <i class="bi bi-lightbulb"></i>
+                            <div class="key_info">
+                                <h2>
+                                    نکته طلایی تیم فنی نکسورا
+                                </h2>
+                                <p>
+                                    تمام سیستم‌های ردیف A تا D در سالن Esports نکسورا به‌صورت پیش‌فرض پروفایل آماده
+                                    ۲۴۰Hz و کابل‌های تاییدشده DisplayPort 1.4 دارند و نیاز به تنظیم دستی هنگام ورود
+                                    ندارید.
+                                </p>
+                            </div>
+                        </div>
+                        <p class="article_paragraph">
+                            استفاده از مانیتورهای با نرخ نوسازی بالا، در کنار
+                            تنظیمات مناسب سیستم، به شما کمک می‌کند حرکات را
+                            روان‌تر مشاهده کنید و کنترل بیشتری روی بازی داشته باشید.
+                        </p>
+                        <div class="content_heading">
+                            <span class="heading-line"></span>
+                            <h2>2. هماهنگی تیمی و آمادگی برای کاپ هفتگی</h2>
+                        </div>
+
+                        <p class="article_paragraph">
+                            برای استفاده از تمام ظرفیت مانیتور، ابتدا باید
+                            مطمئن شوید نرخ نوسازی آن در تنظیمات ویندوز روی
+                            بالاترین مقدار پشتیبانی‌شده قرار گرفته است.
+                        </p>
+                        <p class="article_paragraph">
+                            برای استفاده از تمام ظرفیت مانیتور، ابتدا باید
+                            مطمئن شوید نرخ نوسازی آن در تنظیمات ویندوز روی
+                            بالاترین مقدار پشتیبانی‌شده قرار گرفته است.
+                            برای استفاده از تمام ظرفیت مانیتور، ابتدا باید
+                            مطمئن شوید نرخ نوسازی آن در تنظیمات ویندوز روی
+                            بالاترین مقدار پشتیبانی‌شده قرار گرفته است.
+                        </p>
+                        <div class="blog_tag">
+                            برچسب :
+                            <span>volrant</span>
+                            <span>مانیتور 240Hz</span>
+                            <span>تنظیمات موس</span>
+                            <span>تورنمنت‌های نکسورا</span>
+                        </div>
+                    </div>
+                    <div class="article_comments">
+                        <div class="comments_heading">
+                            <h3>نظرات کاربران</h3>
+                            <span>۲ نظر</span>
+                        </div>
+                        <form class="comment_form">
+                            <textarea placeholder="نظر خودت رو درباره این مقاله بنویس..."></textarea>
+                            <button type="submit" class="full_red_btn">
+                                <i class="bi bi-send"></i>
+                                ارسال دیدگاه
+                            </button>
+                        </form>
+                        <div class="comments_list">
+                            <div class="comment_item">
+                                <div class="comment_profile">
+                                    <div class="comment_avatar">
+                                        <img src="img/playerthree.png" alt="">
+                                    </div>
+                                    <div class="comment_user">
+                                        <h4>علی محمدی</h4>
+                                        <span>۲ ساعت پیش</span>
+                                    </div>
+                                </div>
+                                <p>
+                                    مقاله خیلی مفیدی بود. مخصوصاً توضیحات مربوط به
+                                    تنظیم نرخ نوسازی مانیتور.
+                                </p>
+                            </div>
+                            <!-- item start -->
+                            <div class="comment_item">
+                                <div class="comment_profile">
+                                    <div class="comment_avatar">
+                                        <img src="img/playerCard1.webp" alt="user photo">
+                                    </div>
+                                    <div class="comment_user">
+                                        <h4>مهدی رضایی</h4>
+                                        <span>دیروز</span>
+                                    </div>
+                                </div>
+                                <p>
+                                    ممنون بابت توضیحات کاملتون. منتظر مقاله‌های بعدی هستم.
+                                </p>
+                            </div>
+                            <!-- item end -->
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="col-4 sidebar">
-                <div class="col-12">
-                    <div class="form-field">
-                        <div class="d-flex align-items-center gap-3 p-4 border rounded-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                aria-hidden="true" viewBox="0 0 16 16">
-                                <path
-                                    d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
-                            </svg>
-                            <input type="search" class="form-ghost" id="exampleGhostInput"
-                                placeholder="جست و جو در وبلاگ" aria-label="Search docs">
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12">
-                    <div class="latest_posts">
-                        <h4>پست های اخیر</h4>
-                        <!-- single post -->
-                        <div class="single_latest_post">
-                            <img src="img/mini_latest_blog.png" alt="">
-                            <div class="single_blog_content">
-                                <h6>برگذاری تورنمنت آنلاین برترین ها</h6>
-                                <span>توسط : مدیر</span>
-                            </div>
+            <div class="lg:col-4 col-12">
+                <div class="article_sidebar">
+                    <div class="sidebar_toc">
+                        <h3 class="sidebar_title">
+                            <i class="bi bi-list"></i>
+                            سرفصل‌های مقاله
+                        </h3>
+                        <ul class="toc_list">
+                            <li>
+                                <a href="#section-one">
+                                    ۱. رفع مشکل Input Lag و نرخ نوسازی 240Hz
+                                </a>
+                            </li>
 
-                        </div>
-                        <!-- single post -->
-                        <div class="single_latest_post">
-                            <img src="img/mini_latest_blog2.png" alt="">
-                            <div class="single_blog_content">
-                                <h6>رزرو اتاق VIP با تخفیف</h6>
-                                <span>توسط : مدیر</span>
-                            </div>
+                            <li>
+                                <a href="#section-two">
+                                    ۲. انتخاب DPI و eDPI استاندارد
+                                </a>
+                            </li>
 
-                        </div>
-                        <!-- single post -->
-                        <div class="single_latest_post">
-                            <img src="img/mini_latest_blog3.png" alt="">
-                            <div class="single_blog_content">
-                                <h6>برترین های بازی این ماه</h6>
-                                <span>توسط : مدیر</span>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12">
-                    <div class="tags_section">
-                        <h4>هشتگ ها</h4>
-                        <div class="tags_container m_top">
-                            <a href="blog.html">#رزرو_میز</a>
-                            <a href="blog.html">#تورنمنت_ها</a>
-                            <a href="blog.html">#رقیب</a>
-                        </div>
-                        <div class="tags_container m_top">
-                            <a href="blog.html">#رنکینگ</a>
-                            <a href="blog.html">#بازی_جدید</a>
-                            <a href="blog.html">#واقعیت_مجازی</a>
-                        </div>
-                    </div>
-
-                </div>
-                <div class="col-12">
-                    <div class="follow-us">
-                        <h4>دنبال کردن</h4>
-                        <ul class="social_links">
-                            <li><a href="">
-                                    <img src="img/icons8-dribble-24.png" alt="">
-                                </a></li>
-                            <li><a href="">
-                                    <img src="img/icons8-discord-24.png" alt="">
-                                </a></li>
-                            <li><a href="">
-                                    <img src="img/icons8-instagram-24.png" alt="">
-                                </a></li>
+                            <li>
+                                <a href="#section-three">
+                                    ۳. هماهنگی تیمی در بوت‌کمپ
+                                </a>
+                            </li>
                         </ul>
                     </div>
+                    <div class="sidebar_reservation">
+                        <span class="reservation_badge">
+                            تجربه عملی در باشگاه
+                        </span>
+                        <h3 class="sidebar_title">تست سیستم‌های 240Hz تکسورا</h3>
+                        <p>
+                            همین حالا یکی از سیستم‌های مجهز به RTX 4080
+                            مانیتور 240 هرتز را بدون معطلی رزرو کنید.
+                        </p>
+                        <a href="#" class="full_red_btn reservation_btn">
+                            <i class="bi bi-calendar2_check"></i>
+                            رزرو آنلاین سانس
+                        </a>
+                    </div>
+                    <div class="sidebar_related">
+                        <h3 class="sidebar_title">مقالات مرتبط</h3>
+                        <div class="related-list">
+                            <a href="#" class="related_item">
+                                <img src="img/playerthree.png" alt="راهنمای خرید مانیتور گیمینگ">
 
+                                <div class="related_info">
+                                    <h4>راهنمای خرید بهترین مانیتور گیمینگ</h4>
+                                    <span>
+                                        <i class="bi bi-clock"></i>
+                                        ۵ دقیقه مطالعه
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="#" class="related_item">
+                                <img src="img/playerCard1.webp" alt="تنظیمات موس گیمینگ">
+
+                                <div class="related_info">
+                                    <h4>بهترین تنظیمات موس برای بازی‌های رقابتی</h4>
+                                    <span>
+                                        <i class="bi bi-clock"></i>
+                                        ۸ دقیقه مطالعه
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -247,72 +366,124 @@
     <!-- =========================
          footer Start
         ===========================-->
-    <div class="container footer text-center">
-        <div class="row align-items-center contact_info">
-            <div class="col-4">
-                <img src="img/icons8-phone-48(1).png" alt="Phone" class="footer_contact_icon">
-                <p class="contact_content">09123456789</p>
-            </div>
-            <div class="col-4">
-                <img src="img/icons8-email-48(1).png" alt="Email" class="footer_contact_icon">
-                <p class="contact_content">AAA@gmail.com</p>
-            </div>
-            <div class="col-4">
-                <img src="img/icons8-location-48(1).png" alt="Location" class="footer_contact_icon">
-                <p class="contact_content">ایران قم</p>
-            </div>
-        </div>
-        <div class="row align-items-center">
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>درباره ما</h4>
-                    <a href="#">داستان ما</a>
-                    <a href="#">ثبت شکایات</a>
-                    <a href="#">تماس با ما</a>
-                    <a href="#">قوانین و مقررات</a>
+    <div class="footer text-center desktop_footer">
+        <div class="custom_container">
+            <div class="row contact_info">
+                <div class="col-4">
+                    <img src="img/icons8-phone-48(1).png" alt="Phone" class="footer_contact_icon">
+                    <p class="contact_content">09123456789</p>
                 </div>
-
-            </div>
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>راهنما</h4>
-                    <a href="#">نحوه ثبت سفارش</a>
-                    <a href="#">آموزش ثبت نام</a>
-                    <a href="#">مدت زمان دریافت سفارش</a>
+                <div class="col-4">
+                    <img src="img/icons8-email-48(1).png" alt="Email" class="footer_contact_icon">
+                    <p class="contact_content">nexora@gmail.com</p>
                 </div>
-
-            </div>
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>دسته بندی محبوب</h4>
-                    <a href="#">گیفت کارت استیم</a>
-                    <a href="#">گیفت کارت پلی استیشن</a>
-                    <a href="#">بازی های موبایل</a>
+                <div class="col-4">
+                    <img src="img/icons8-location-48(1).png" alt="Location" class="footer_contact_icon">
+                    <p class="contact_content">ایران قم</p>
                 </div>
-
             </div>
-            <div class="col-3">
-                <div class="footer_column">
-                    <h4>عضویت</h4>
-                    <form class="newsletter">
-                        <input type="email" placeholder="ایمیل خود را وارد کنید ...">
-                        <button type="submit">
-                            <img src="img/icons8-arrow-left-24.png" alt="">
-                        </button>
-                    </form>
+            <div class="row m_top">
+                <div class="col-3">
+                    <img src="img/footer_logo.png" alt="" class="footer_logo">
+                    <p class="footer_desc">
+                        پلتفرم تخصصی گیمینگ، رزرو آنلاین کنسول و سیستم‌های Esports و برگزاری تورنمنت‌های حرفه‌ای در
+                        ایران.
+                    </p>
                 </div>
+                <div class="col-2">
+                    <div class="footer_column">
+                        <h4>درباره ما</h4>
+                        <a href="#">داستان ما</a>
+                        <a href="#">ثبت شکایات</a>
+                        <a href="contact-us.html">تماس با ما</a>
+                        <a href="#">قوانین و مقررات</a>
+                    </div>
 
+                </div>
+                <div class="col-2">
+                    <div class="footer_column">
+                        <h4>راهنما</h4>
+                        <a href="#">نحوه ثبت سفارش</a>
+                        <a href="#">آموزش ثبت نام</a>
+                        <a href="#">مدت زمان دریافت سفارش</a>
+                    </div>
+
+                </div>
+                <div class="col-2">
+                    <div class="footer_column">
+                        <h4>دسته بندی محبوب</h4>
+                        <a href="#">گیفت کارت استیم</a>
+                        <a href="#">گیفت کارت پلی استیشن</a>
+                        <a href="#">بازی های موبایل</a>
+                    </div>
+
+                </div>
+                <div class="col-3">
+                    <div class="footer_column newsletter_section">
+                        <h4>عضویت</h4>
+                        <form class="newsletter">
+                            <input type="email" placeholder="ایمیل خود را وارد کنید ...">
+                            <button type="submit">
+                                <img src="img/icons8-arrow-left-24.png" alt="">
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
             </div>
-        </div>
-        <div class="row">
-            <div class="col-12">
-                <p class="copyright">تمامی حقوق سایت متعلق به کافه گیم نکســورا می باشد .</p>
+            <div class="row">
+                <div class="col-12">
+                    <p class="copyright">تمامی حقوق سایت متعلق به کافه گیم نکســورا می باشد .</p>
+                </div>
             </div>
         </div>
     </div>
+    <!-- mobile footer -->
+    <div class="mobile_footer">
+        <div class="mobile_footer_logo">
+            <img src="img/footer_logo.png" alt="Nexora">
+            <p>پلتفرم تخصصی گیمینگ و رزرو آنلاین</p>
+        </div>
 
+        <div class="mobile_footer_contact">
+            <div>
+                <span>شماره تماس</span>
+                <p>09123456789</p>
+            </div>
+
+            <div>
+                <span>آدرس ایمیل</span>
+                <p>nexora@gmail.com</p>
+            </div>
+
+            <div>
+                <span>موقعیت مکانی</span>
+                <p>ایران، قم</p>
+            </div>
+        </div>
+
+        <div class="mobile_footer_social">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-telegram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+        </div>
+
+        <div class="mobile_footer_links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="blog.html">وبلاگ</a>
+            <a href="about-us.html">درباره ما</a>
+            <a href="contact-us.html">تماس با ما</a>
+        </div>
+
+        <p class="mobile_copyright">
+            تمامی حقوق سایت متعلق به کافه گیم نکــسورا می‌باشد.
+        </p>
+    </div>
+    <!-- jquery -->
+    <script src="js/jquery.js"></script>
     <!-- bootstrap js -->
-    <script src="js/bootstrap.js"></script>
+    <script src="js/bootstrap.js" type="module"></script>
     <!-- main js -->
     <script src="js/main.js"></script>
 </body>
