@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Login</title>
+    <!-- bootstrap icons css -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <!-- bootstarp -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- =========================
+         header Start
+    ===========================-->
+    <div class="header_stick">
+        <div class="container">
+            <header>
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-6 md:col-6 xl:col-3 text-start">
+                        <img src="img/logo.png" alt="site logo" class="header_logo">
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-3 text-end">
+                        <a href="index.html" class="back_home">
+                            <span>
+                                بازگشت به صفحه اصلی
+                            </span>
+                            <i class="bi bi-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </div>
+    <!-- =========================
+     login content Start
+    ===========================-->
+    <div class="container log_page">
+        <div class="row align-items-stretch">
+
+            <div class="col-12 lg:col-5 log_text">
+                <div class="device_preview">
+                    <img src="img/book.jpg">
+                </div>
+
+                <h2>وارد دنیای رقابتی <span class="text_red">نکسورا</span> شوید </h2>
+
+                <h5>
+                    با ساخت حساب کاربری، سانس‌های خود را در چند ثانیه رزرو کنید، در تورنمنت‌ها امتیاز بگیرید و به رتبه
+                    اول جدول برسید.
+                </h5>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-auto log_icon_box">
+                        <i class="bi bi-lightning log_icon"></i>
+                    </div>
+                    <div class="col single_blog_content">
+                        <h6>رزرو آنی سیستم‌های RTX 4080 و اتاق‌های PS5</h6>
+                    </div>
+                </div>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-auto log_icon_box">
+                        <i class="bi bi-trophy log_icon"></i>
+                    </div>
+                    <div class="col single_blog_content">
+                        <h6>ثبت‌نام سریع در لیگ‌های هفتگی با جوایز نقدی</h6>
+                    </div>
+                </div>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-auto log_icon_box">
+                        <i class="bi bi-tag log_icon"></i>
+                    </div>
+                    <div class="col single_blog_content">
+                        <h6>دریافت ۲۰٪ اعتبار هدیه برای اولین رزرو گروهی</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- login form -->
+
+            <div class="col-12 lg:col-7">
+                <div class="form log_form">
+
+                    <input type="radio" name="tab" id="login" checked>
+                    <input type="radio" name="tab" id="signup">
+
+                    <div class="log_btn align-items-center">
+                        <label for="login">ورود به حساب</label>
+                        <label for="signup">ثبت نام عضو جدید</label>
+                    </div>
+
+                    <div class="tab-content">
+
+                        <div class="tab-pane login_section">
+
+                            <div class="col-6 m_top">
+                                <h2>خوش آمدید، گیمر!</h2>
+                                <h5>اطلاعات حساب کاربری خود را وارد کنید.</h5>
+                            </div>
+
+
+                            <form id="login_form">
+
+                                <div class="m_top contact_input">
+                                    <label for="user" class="form-label mb-2">
+                                        شماره موبایل یا ایمیل
+                                    </label>
+
+                                    <input type="text" class="form-control" id="user"
+                                        placeholder="شماره موبایل یا ایمیل شما ...">
+                                </div>
+
+
+                                <div class="m_top contact_input">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <label for="login_password" class="form-label mb-2">رمز عبور</label>
+                                        <a class="forgot_password" href="#">رمز عبور را فراموش کرده اید؟</a>
+                                    </div>
+                                    <input type="password" class="form-control" id="login_password"
+                                        placeholder="رمز عبور...">
+                                </div>
+
+                                <div class="form-field m_top">
+                                    <input type="checkbox" id="login_remember" class="check theme-danger" checked>
+
+                                    <label for="login_remember">
+                                        مرا در این دستگاه بخاطر بسپار
+                                    </label>
+                                </div>
+
+                                <button class="btn-solid theme-primary btn_red contact_btn m_top" type="button">
+                                    <i class="bi bi-box-arrow-in-right"></i>
+                                    ورود به پنل گیمر
+                                </button>
+
+                                <div class="divider m_top col-4 lg:col-8">
+                                    <div class="line"></div>
+                                    <span>یا ورود سریع با</span>
+                                    <div class="line"></div>
+                                </div>
+
+                                <div class="m_top log_btn2">
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-discord"></i>
+                                        ورود با Discord
+                                    </button>
+
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-person-circle"></i>
+                                        ورود با حساب گوگل
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+
+                        <!-- signup form -->
+                        <div class="tab-pane signup_section">
+
+                            <div class="row m_top">
+                                <div class="col-6">
+                                    <h2>ساخت حساب نکسورا</h2>
+                                    <h5>تنها در 30 ثانیه پروفایل گیمینگ خود را بسازید.</h5>
+                                </div>
+                            </div>
+
+                            <form id="signup_form">
+
+                                <div class="m_top contact_input contact_input2">
+
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">
+                                            نام و نام خانوادگی
+                                        </label>
+
+                                        <input type="text" class="form-control" id="name" placeholder="نام شما ...">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="nickname" class="form-label">
+                                            گیمرتگ (Nickname)
+                                        </label>
+
+                                        <input type="text" class="form-control" id="nickname"
+                                            placeholder="Faram_IR ...">
+                                    </div>
+
+                                </div>
+
+                                <div class="m_top contact_input contact_input2">
+
+                                    <div class="mb-3">
+                                        <label for="telphon" class="form-label">
+                                            شماره موبایل
+                                        </label>
+
+                                        <input type="tel" class="form-control" id="telphon"
+                                            placeholder="شماره موبایل شما...">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="game" class="form-label">
+                                            بازی اصلی
+                                        </label>
+
+                                        <input type="text" class="form-control" id="game" placeholder="GTA6 ...">
+                                    </div>
+
+                                </div>
+
+                                <div class="m_top contact_input">
+                                    <label for="signup_password" class="form-label mb-2">
+                                        رمز عبور
+                                    </label>
+
+                                    <input type="password" class="form-control" id="signup_password"
+                                        placeholder="حداقل 8 کاراکتر ...">
+                                </div>
+
+                                <div class="form-field m_top">
+                                    <input type="checkbox" id="signup_remember" class="check theme-danger" checked>
+
+                                    <label for="signup_remember">
+                                        مرا در این دستگاه بخاطر بسپار
+                                    </label>
+                                </div>
+
+                                <button class="btn-solid theme-primary btn_red contact_btn m_top" type="button">
+                                    <i class="bi bi-person-add"></i>
+                                    تکمیل ثبت نام و دریافت کد هدیه
+                                </button>
+
+                                <div class="divider m_top">
+                                    <div class="line"></div>
+                                    <span>یا ورود سریع با</span>
+                                    <div class="line"></div>
+                                </div>
+
+                                <div class="m_top log_btn2">
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-discord"></i>
+                                        ورود با Discord
+                                    </button>
+
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-person-circle"></i>
+                                        ورود با حساب گوگل
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+</body>
+
+</html>
