@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexora HomePage</title>
+    <title>Home Page | Nexora</title>
     <!-- bootstrap icons css -->
     <link rel="stylesheet" href="css/bootstrap-icons.min.css">
     <!-- bootstarp -->
@@ -14,7 +14,7 @@
 </head>
 
 <body>
-    <!-- =========================
+<!-- =========================
          header Start
     ===========================-->
     <div class="header_stick">
@@ -24,23 +24,71 @@
                     <div class="col-6 md:col-6 xl:col-2">
                         <img src="img/logo.png" alt="site logo" class="header_logo">
                     </div>
-                    <div class="col-6 md:col-6 xl:col:7">
+                    <div class="col-6 md:col-6 xl:col-7">
                         <ul class="nav nav-underline desktop_nav">
+
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">صفحه اصلی</a>
+                                <a class="nav-link active" href="index.html">صفحه اصلی</a>
                             </li>
+
                             <li class="nav-item">
                                 <a class="nav-link" href="about-us.html">درباره ما</a>
                             </li>
+
                             <li class="nav-item">
                                 <a class="nav-link" href="contact-us.html">تماس با ما</a>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="blog.html">وبلاگ</a>
+
+                            <!-- blog -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="blog.html">
+                                    وبلاگ
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li>
+                                        <a href="single-blog.html">وبلاگ تکی</a>
+                                    </li>
+                                </ul>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="single-blog.html">وبلاگ تکی</a>
+                            <!-- shop -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="products.html">
+                                    فروشگاه
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="products.html">صفحه محصولات</a></li>
+                                    <li><a href="single-product.html">محصول تکی</a></li>
+                                    <li><a href="cart.html">سبد خرید</a></li>
+                                    <li><a href="checkout.html">تسویه حساب</a></li>
+                                </ul>
                             </li>
+
+                            <!-- pages -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="#">
+                                    سایر صفحات
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="login-signup.html">ورود</a></li>
+                                    <li><a href="login-signup.html">ثبت نام</a></li>
+                                    <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                    <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                    <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                    <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                    <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                    <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                    <li><a href="faq.html">سوالات متداول</a></li>
+                                    <li><a href="terms.html">قوانین و مقررات</a></li>
+                                    <li><a href="404.html">ارور 404</a></li>
+                                </ul>
+                            </li>
+
                         </ul>
                         <!-- mobile menu start -->
                         <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark"
@@ -54,11 +102,66 @@
                             </div>
                             <div class="drawer-body">
                                 <ul class="mobile_menu">
-                                    <li class="mobile_m_item"><a href="index.html">صفحه اصلی</a></li>
-                                    <li class="mobile_m_item"><a href="about-us.html">درباره ما</a></li>
-                                    <li class="mobile_m_item"><a href="contact-us.html">تماس با ما</a></li>
-                                    <li class="mobile_m_item"><a href="blog.html">وبلاگ</a></li>
-                                    <li class="mobile_m_item"><a href="single-blog.html">وبلاگ تکی</a></li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="index.html">صفحه اصلی</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="about-us.html">درباره ما</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="contact-us.html">تماس با ما</a>
+                                    </li>
+
+                                    <!-- blog -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>وبلاگ</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="blog.html">صفحه وبلاگ</a></li>
+                                                <li><a href="single-blog.html">وبلاگ تکی</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- shop -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>فروشگاه</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="products.html">صفحه محصولات</a></li>
+                                                <li><a href="single-product.html">محصول تکی</a></li>
+                                                <li><a href="cart.html">سبد خرید</a></li>
+                                                <li><a href="checkout.html">تسویه حساب</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- other pages -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>سایر صفحات</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="login.html">ورود</a></li>
+                                                <li><a href="register.html">ثبت نام</a></li>
+                                                <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                                <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                                <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                                <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                                <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                                <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                                <li><a href="faq.html">سوالات متداول</a></li>
+                                                <li><a href="rules.html">قوانین و مقررات</a></li>
+                                                <li><a href="404.html">ارور 404</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
                                 </ul>
                             </div>
                         </dialog>

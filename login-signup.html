@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login SignUp | Nexora</title>
+    <!-- bootstrap icons css -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <!-- bootstarp -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- =========================
+         header Start
+    ===========================-->
+   <!-- =========================
+         header Start
+    ===========================-->
+    <div class="header_stick">
+        <div class="custom_container">
+            <header>
+                <div class="row head_row">
+                    <div class="col-6 md:col-6 xl:col-2">
+                        <img src="img/logo.png" alt="site logo" class="header_logo">
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-7">
+                        <ul class="nav nav-underline desktop_nav">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">صفحه اصلی</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="about-us.html">درباره ما</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact-us.html">تماس با ما</a>
+                            </li>
+
+                            <!-- blog -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="blog.html">
+                                    وبلاگ
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li>
+                                        <a href="single-blog.html">وبلاگ تکی</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- shop -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="products.html">
+                                    فروشگاه
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="products.html">صفحه محصولات</a></li>
+                                    <li><a href="single-product.html">محصول تکی</a></li>
+                                    <li><a href="cart.html">سبد خرید</a></li>
+                                    <li><a href="checkout.html">تسویه حساب</a></li>
+                                </ul>
+                            </li>
+
+                            <!-- pages -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="#">
+                                    سایر صفحات
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="login-signup.html">ورود</a></li>
+                                    <li><a href="login-signup.html">ثبت نام</a></li>
+                                    <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                    <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                    <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                    <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                    <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                    <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                    <li><a href="faq.html">سوالات متداول</a></li>
+                                    <li><a href="terms.html">قوانین و مقررات</a></li>
+                                    <li><a href="404.html">ارور 404</a></li>
+                                </ul>
+                            </li>
+
+                        </ul>
+                        <!-- mobile menu start -->
+                        <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark"
+                            aria-labelledby="navbarToggleExternalContentLabel">
+                            <div class="drawer-header">
+                                <h5 class="drawer-title" id="navbarToggleExternalContentLabel">
+                                    <img src="img/logo.png" alt="">
+                                </h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="drawer-body">
+                                <ul class="mobile_menu">
+
+                                    <li class="mobile_m_item">
+                                        <a href="index.html">صفحه اصلی</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="about-us.html">درباره ما</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="contact-us.html">تماس با ما</a>
+                                    </li>
+
+                                    <!-- blog -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>وبلاگ</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="blog.html">صفحه وبلاگ</a></li>
+                                                <li><a href="single-blog.html">وبلاگ تکی</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- shop -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>فروشگاه</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="products.html">صفحه محصولات</a></li>
+                                                <li><a href="single-product.html">محصول تکی</a></li>
+                                                <li><a href="cart.html">سبد خرید</a></li>
+                                                <li><a href="checkout.html">تسویه حساب</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- other pages -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>سایر صفحات</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="login.html">ورود</a></li>
+                                                <li><a href="register.html">ثبت نام</a></li>
+                                                <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                                <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                                <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                                <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                                <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                                <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                                <li><a href="faq.html">سوالات متداول</a></li>
+                                                <li><a href="rules.html">قوانین و مقررات</a></li>
+                                                <li><a href="404.html">ارور 404</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </dialog>
+                        <nav class="navbar bg-body mobile_menu_btn" data-bs-theme="dark">
+                            <div class="container-fluid">
+                                <div class="mobile_menu_account">
+                                    <a href="account.html" class="user_icon">
+                                        <i class="bi bi-person"></i>
+                                    </a>
+                                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                                        data-bs-target="#navbarToggleExternalContent"
+                                        aria-controls="navbarToggleExternalContent" aria-label="Toggle navigation">
+                                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </nav>
+                        <!-- end of mobile menu -->
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-3 text-end desktop_actions">
+                        <a href="#" class="header_icon help_icon">
+                            <i class="bi bi-question-circle"></i> راهنمایی
+                        </a>
+                        <button type="button" class="header_icon full_red_btn">
+                            <i class="bi bi-person"></i>
+                            حساب کاربری
+                        </button>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </div>
+    <!-- =========================
+     login content Start
+    ===========================-->
+    <div class="container log_page">
+        <div class="row align-items-stretch">
+
+            <div class="col-12 lg:col-5 log_text">
+                <div class="device_preview">
+                    <img src="img/book.jpg">
+                </div>
+
+                <h2>وارد دنیای رقابتی <span class="text_red">نکسورا</span> شوید </h2>
+
+                <h5>
+                    با ساخت حساب کاربری، سانس‌های خود را در چند ثانیه رزرو کنید، در تورنمنت‌ها امتیاز بگیرید و به رتبه
+                    اول جدول برسید.
+                </h5>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-auto log_icon_box">
+                        <i class="bi bi-lightning log_icon"></i>
+                    </div>
+                    <div class="col single_blog_content">
+                        <h6>رزرو آنی سیستم‌های RTX 4080 و اتاق‌های PS5</h6>
+                    </div>
+                </div>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-auto log_icon_box">
+                        <i class="bi bi-trophy log_icon"></i>
+                    </div>
+                    <div class="col single_blog_content">
+                        <h6>ثبت‌نام سریع در لیگ‌های هفتگی با جوایز نقدی</h6>
+                    </div>
+                </div>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-auto log_icon_box">
+                        <i class="bi bi-tag log_icon"></i>
+                    </div>
+                    <div class="col single_blog_content">
+                        <h6>دریافت ۲۰٪ اعتبار هدیه برای اولین رزرو گروهی</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- login form -->
+
+            <div class="col-12 lg:col-7">
+                <div class="form log_form">
+
+                    <input type="radio" name="tab" id="login" checked>
+                    <input type="radio" name="tab" id="signup">
+
+                    <div class="log_btn align-items-center">
+                        <label for="login">ورود به حساب</label>
+                        <label for="signup">ثبت نام عضو جدید</label>
+                    </div>
+
+                    <div class="tab-content">
+
+                        <div class="tab-pane login_section">
+
+                            <div class="col-6 m_top">
+                                <h2>خوش آمدید، گیمر!</h2>
+                                <h5>اطلاعات حساب کاربری خود را وارد کنید.</h5>
+                            </div>
+
+
+                            <form id="login_form">
+
+                                <div class="m_top contact_input">
+                                    <label for="user" class="form-label mb-2">
+                                        شماره موبایل یا ایمیل
+                                    </label>
+
+                                    <input type="text" class="form-control" id="user"
+                                        placeholder="شماره موبایل یا ایمیل شما ...">
+                                </div>
+
+
+                                <div class="m_top contact_input">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <label for="login_password" class="form-label mb-2">رمز عبور</label>
+                                        <a class="forgot_password" href="#">رمز عبور را فراموش کرده اید؟</a>
+                                    </div>
+                                    <input type="password" class="form-control" id="login_password"
+                                        placeholder="رمز عبور...">
+                                </div>
+
+                                <div class="form-field m_top">
+                                    <input type="checkbox" id="login_remember" class="check theme-danger" checked>
+
+                                    <label for="login_remember">
+                                        مرا در این دستگاه بخاطر بسپار
+                                    </label>
+                                </div>
+
+                                <button class="btn-solid theme-primary btn_red contact_btn m_top" type="button">
+                                    <i class="bi bi-box-arrow-in-right"></i>
+                                    ورود به پنل گیمر
+                                </button>
+
+                                <div class="divider m_top col-4 lg:col-8">
+                                    <div class="line"></div>
+                                    <span>یا ورود سریع با</span>
+                                    <div class="line"></div>
+                                </div>
+
+                                <div class="m_top log_btn2">
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-discord"></i>
+                                        ورود با Discord
+                                    </button>
+
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-person-circle"></i>
+                                        ورود با حساب گوگل
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+
+                        <!-- signup form -->
+                        <div class="tab-pane signup_section">
+
+                            <div class="row m_top">
+                                <div class="col-6">
+                                    <h2>ساخت حساب نکسورا</h2>
+                                    <h5>تنها در 30 ثانیه پروفایل گیمینگ خود را بسازید.</h5>
+                                </div>
+                            </div>
+
+                            <form id="signup_form">
+
+                                <div class="m_top contact_input contact_input2">
+
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">
+                                            نام و نام خانوادگی
+                                        </label>
+
+                                        <input type="text" class="form-control" id="name" placeholder="نام شما ...">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="nickname" class="form-label">
+                                            گیمرتگ (Nickname)
+                                        </label>
+
+                                        <input type="text" class="form-control" id="nickname"
+                                            placeholder="Faram_IR ...">
+                                    </div>
+
+                                </div>
+
+                                <div class="m_top contact_input contact_input2">
+
+                                    <div class="mb-3">
+                                        <label for="telphon" class="form-label">
+                                            شماره موبایل
+                                        </label>
+
+                                        <input type="tel" class="form-control" id="telphon"
+                                            placeholder="شماره موبایل شما...">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="game" class="form-label">
+                                            بازی اصلی
+                                        </label>
+
+                                        <input type="text" class="form-control" id="game" placeholder="GTA6 ...">
+                                    </div>
+
+                                </div>
+
+                                <div class="m_top contact_input">
+                                    <label for="signup_password" class="form-label mb-2">
+                                        رمز عبور
+                                    </label>
+
+                                    <input type="password" class="form-control" id="signup_password"
+                                        placeholder="حداقل 8 کاراکتر ...">
+                                </div>
+
+                                <div class="form-field m_top">
+                                    <input type="checkbox" id="signup_remember" class="check theme-danger" checked>
+
+                                    <label for="signup_remember">
+                                        مرا در این دستگاه بخاطر بسپار
+                                    </label>
+                                </div>
+
+                                <button class="btn-solid theme-primary btn_red contact_btn m_top" type="button">
+                                    <i class="bi bi-person-add"></i>
+                                    تکمیل ثبت نام و دریافت کد هدیه
+                                </button>
+
+                                <div class="divider m_top">
+                                    <div class="line"></div>
+                                    <span>یا ورود سریع با</span>
+                                    <div class="line"></div>
+                                </div>
+
+                                <div class="m_top log_btn2">
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-discord"></i>
+                                        ورود با Discord
+                                    </button>
+
+                                    <button type="button" class="about_btn2 section_title back_home">
+                                        <i class="bi bi-person-circle"></i>
+                                        ورود با حساب گوگل
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+</body>
+
+</html>
