@@ -46,6 +46,7 @@ global classes
   border: none;
   border-radius: 15px;
   transition: all 0.3s ease;
+  z-index: 1110;
 }
 .full_red_btn:hover {
   background-color: #ff525c;
@@ -146,6 +147,7 @@ header Start
   top: 50%;
   translate: 0 -50%;
   flex-wrap: nowrap;
+  
 }
 .header_logo {
   width: 95%;
@@ -210,6 +212,7 @@ header Start
 }
 .desktop_actions {
   flex-wrap: nowrap;
+  z-index: 1110;
 }
 @media (max-width: 1279px) {
   .desktop_nav,
