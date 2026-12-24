@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile | Nexora</title>
+    <!-- bootstrap icons css -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <!-- bootstarp -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- =========================
+             header Start
+        ===========================-->
+    <div class="header_stick">
+        <div class="custom_container">
+            <header>
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-6 md:col-6 xl:col-3 text-start">
+                        <img src="img/logo.png" alt="site logo" class="header_logo">
+                    </div>
+
+                    <div class="col-6 md:col-6 xl:col-3 text-end">
+                        <a href="index.html" class="back_home">
+                            <span>بازگشت به صفحه اصلی</span>
+                            <i class="bi bi-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </div>
+    <!-- =========================
+             orderContent Start
+        ===========================-->
+    <div class="order_history">
+        <div class="custom_container">
+            <div class="order_page_header">
+                <div class="order_page_title">
+                    <h1>تاریخچه ثبت صفارش ها</h1>
+                    <p>مشاهده وضعیت ارسال تجهیزات، اشتراک‌های دیجیتال و فاکتورهای پرداخت‌شده.</p>
+                </div>
+                <div class="order_filters">
+                    <button class="order_filter active" data-filter="all">
+                        همه
+                    </button>
+
+                    <button class="order_filter" data-filter="completed">
+                        تکمیل شده
+                    </button>
+
+                    <button class="order_filter" data-filter="shipping">
+                        در حال ارسال
+                    </button>
+                </div>
+
+            </div>
+            <div class="orders_list">
+                <div class="order_card" data-status="shipping">
+                    <div class="order_info">
+                        <div class="order_top">
+                            <strong class="order_code">#NX-948210</strong>
+                            <span class="order_status shipping_status">
+                                در حال ارسال اکسپرس
+                            </span>
+                            <span class="order_date">۲۸ آذر ۱۴۰۵</span>
+                        </div>
+                        <h3>
+                            موس بی‌سیم NEXORA Pro 4K + کارت اشتراک ۲۰ ساعته VIP
+                        </h3>
+                    </div>
+                    <div class="order_actions">
+                        <strong class="order_price">۶,۲۰۰,۰۰۰ تومان</strong>
+                        <a href="#" class="order_invoice">
+                            مشاهده فاکتور
+                        </a>
+                    </div>
+                </div>
+                <!--2 -->
+                <div class="order_card" data-status="completed">
+                    <div class="order_info">
+                        <div class="order_top">
+                            <strong class="order_code">#NX-941085</strong>
+                            <span class="order_status completed_status">
+                                تحویل شده
+                            </span>
+                            <span class="order_date">۱۴ آبان ۱۴۰۵</span>
+                        </div>
+                        <h3>
+                            کیبورد مکانیکال NEXORA Rapid 65%
+                        </h3>
+                    </div>
+                    <div class="order_actions">
+                        <strong class="order_price">۶,۸۰۰,۰۰۰ تومان</strong>
+                        <a href="#" class="order_invoice">
+                            مشاهده فاکتور
+                        </a>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="order_card" data-status="shipping">
+                    <div class="order_info">
+                        <div class="order_top">
+                            <strong class="order_code">#NX-936520</strong>
+                            <span class="order_status shipping_status">
+                                در حال ارسال
+                            </span>
+                            <span class="order_date">۱۰ آبان ۱۴۰۵</span>
+                        </div>
+                        <h3>
+                            هدست گیمینگ NEXORA Surround X
+                        </h3>
+                    </div>
+                    <div class="order_actions">
+                        <strong class="order_price">۳,۴۵۰,۰۰۰ تومان</strong>
+
+                        <a href="#" class="order_invoice">
+                            مشاهده فاکتور
+                        </a>
+                    </div>
+                </div>
+                  <!--4 -->
+                <div class="order_card" data-status="completed">
+                    <div class="order_info">
+                        <div class="order_top">
+                            <strong class="order_code">#NX-941085</strong>
+                            <span class="order_status completed_status">
+                                تحویل شده
+                            </span>
+                            <span class="order_date">۱۴ آبان ۱۴۰۵</span>
+                        </div>
+                        <h3>
+                           موس پد طرح گیمینگ
+                        </h3>
+                    </div>
+                    <div class="order_actions">
+                        <strong class="order_price">450,000 تومان</strong>
+                        <a href="#" class="order_invoice">
+                            مشاهده فاکتور
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- =========================
+             footer Start
+        ===========================-->
+    <div class="footer text-center">
+        <div class="custom_container">
+            <div class="row">
+                <div class="col-12">
+                    <p class="copyright">
+                        تمامی حقوق سایت متعلق به کافه گیم نکســورا می باشد.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- jquery -->
+    <script src="js/jquery.js"></script>
+
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.js" type="module"></script>
+
+    <!-- main js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
