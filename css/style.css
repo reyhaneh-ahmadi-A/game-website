@@ -2808,244 +2808,244 @@ edit page start
    userdash page
 ========================= */
 .profile_card {
-    background-color: #1c1c1c;
-    border: 1px solid #303236;
-    border-radius: 22px;
-    padding: 24px;
+  background-color: #1c1c1c;
+  border: 1px solid #303236;
+  border-radius: 22px;
+  padding: 24px;
 }
 .card_header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
 }
 .card_title {
-    color: #fff;
-    font-size: 19px;
-    margin: 0 0 18px;
-    font-weight: bold;
+  color: #fff;
+  font-size: 19px;
+  margin: 0 0 18px;
+  font-weight: bold;
 }
 .icon_box_dash {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 12px;
 }
 .icon_box_dash i {
-    display: flex;
+  display: flex;
 }
 .profile_card a {
-    text-decoration: none;
+  text-decoration: none;
 }
 .profile_header_row {
-    align-items: center;
+  align-items: center;
 }
 .profile_user {
-    display: flex;
-    align-items: center;
-    gap: 18px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
 }
 .profile_avatar {
-    width: 85px;
-    height: 85px;
-    border: 2px solid #e53947;
-    border-radius: 22px;
-    overflow: hidden;
-    flex-shrink: 0;
+  width: 85px;
+  height: 85px;
+  border: 2px solid #e53947;
+  border-radius: 22px;
+  overflow: hidden;
+  flex-shrink: 0;
 }
 .profile_avatar img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .profile_user_info {
-    flex: 1;
+  flex: 1;
 }
 .profile_user_top {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 .profile_user_top h2 {
-    font-size: 24px;
-    margin: 0;
-    color: #fff;
+  font-size: 24px;
+  margin: 0;
+  color: #fff;
 }
 .profile_username {
-    color: #e53947;
-    font-weight: bold;
-    direction: ltr;
+  color: #e53947;
+  font-weight: bold;
+  direction: ltr;
 }
 .profile_vip {
-    background-color: #c92335;
-    color: #fff;
-    padding: 5px 12px;
-    border-radius: 20px;
-    font-size: 12px;
+  background-color: #c92335;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
 }
 .profile_user_desc {
-    color: #aaa;
-    font-size: 14px;
-    margin: 8px 0 12px;
+  color: #aaa;
+  font-size: 14px;
+  margin: 8px 0 12px;
 }
 .profile_level {
-    display: flex;
-    align-items: center;
-    gap: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 .profile_xp {
-    color: #aaa;
-    font-size: 16px;
-    direction: ltr;
-    white-space: nowrap;
+  color: #aaa;
+  font-size: 16px;
+  direction: ltr;
+  white-space: nowrap;
 }
 .profile_progress {
-    width: 170px;
-    height: 8px;
-    background-color: #292b2e;
-    border-radius: 10px;
-    overflow: hidden;
+  width: 170px;
+  height: 8px;
+  background-color: #292b2e;
+  border-radius: 10px;
+  overflow: hidden;
 }
 .profile_progress_bar {
-    width: 95%;
-    height: 100%;
-    background-color: #e53947;
-    border-radius: 10px;
+  width: 95%;
+  height: 100%;
+  background-color: #e53947;
+  border-radius: 10px;
 }
 .profile_level_text {
-    color: #fff;
-    font-size: 13px;
-    font-weight: bold;
-    white-space: nowrap;
+  color: #fff;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
 }
 .profile_actions {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
 }
 .profile_btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 12px 20px;
-    border-radius: 14px;
-    text-decoration: none;
-    color: #fff;
-    font-size: 14px;
-    transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
 }
 .profile_btn_logout {
-    background-color: #1c1c1c;
-    border: 1px solid #333;
+  background-color: #1c1c1c;
+  border: 1px solid #333;
 }
 .profile_btn_logout:hover {
-    background-color: #292b2e;
-    color: #fff;
+  background-color: #292b2e;
+  color: #fff;
 }
 .profile_row {
-    align-items: start;
-    row-gap: 24px;
+  align-items: start;
+  row-gap: 24px;
 }
 .profile_main,
 .profile_sidebar {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 .reservation_header,
 .reservation_status,
 .reservation_body,
 .reservation_info_item {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 .reservation_header {
-    justify-content: space-between;
-    gap: 15px;
-    margin-bottom: 20px;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
 }
 .reservation_status {
-    gap: 10px;
+  gap: 10px;
 }
 .reservation_status span:first-child {
-    background-color: #239c89;
-    color: #fff;
-    padding: 6px 13px;
-    border-radius: 20px;
-    font-size: 12px;
+  background-color: #239c89;
+  color: #fff;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
 }
 .reservation_code {
-    color: #aaa;
-    font-size: 14px;
-    direction: ltr;
+  color: #aaa;
+  font-size: 14px;
+  direction: ltr;
 }
 .reservation_countdown {
-    color: #e53947;
-    font-size: 13px;
-    font-weight: bold;
+  color: #e53947;
+  font-size: 13px;
+  font-weight: bold;
 }
 .reservation_body {
-    gap: 18px;
+  gap: 18px;
 }
 .reservation_image {
-    width: 255px;
-    height: 155px;
-    flex-shrink: 0;
-    border-radius: 17px;
-    overflow: hidden;
+  width: 255px;
+  height: 155px;
+  flex-shrink: 0;
+  border-radius: 17px;
+  overflow: hidden;
 }
 .reservation_image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .reservation_details {
-    flex: 1;
-    min-width: 0;
+  flex: 1;
+  min-width: 0;
 }
 .reservation_details h3 {
-    color: #fff;
-    font-size: 19px;
-    margin-bottom: 18px;
-    font-weight: bold;
+  color: #fff;
+  font-size: 19px;
+  margin-bottom: 18px;
+  font-weight: bold;
 }
 .reservation_info {
-    display: flex;
-    gap: 10px;
+  display: flex;
+  gap: 10px;
 }
 .reservation_info_item {
-    flex: 1;
-    min-width: 0;
-    background-color: #121417;
-    border: 1px solid #303236;
-    border-radius: 15px;
-    padding: 12px 8px;
-    flex-direction: column;
-    gap: 5px;
-    text-align: center;
+  flex: 1;
+  min-width: 0;
+  background-color: #121417;
+  border: 1px solid #303236;
+  border-radius: 15px;
+  padding: 12px 8px;
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
 }
 .reservation_info_item span {
-    color: #aaa;
-    font-size: 14px;
+  color: #aaa;
+  font-size: 14px;
 }
 .reservation_info_item strong {
-    color: #fff;
-    font-size: 13px;
+  color: #fff;
+  font-size: 13px;
 }
 .reservation_entry_code {
-    color: #e53947 !important;
-    direction: ltr;
+  color: #e53947 !important;
+  direction: ltr;
 }
 .squad_header {
-    margin-bottom: 22px;
+  margin-bottom: 22px;
 }
 .squad_header,
 .recent_header,
-.achievements_header{
+.achievements_header {
   display: flex;
   justify-content: space-between;
 }
@@ -3055,284 +3055,284 @@ edit page start
 .squad_member_info span,
 .tournament_info strong,
 .tournament_info span {
-    margin: 0;
+  margin: 0;
 }
 .squad_header p,
 .squad_member_info span,
 .tournament_info span {
-    color: #999;
-    font-size: 14px;
+  color: #999;
+  font-size: 14px;
 }
 .squad_manage,
 .achievements_link,
 .recent_header a {
-    color: #e53947;
-    text-decoration: none;
+  color: #e53947;
+  text-decoration: none;
 }
 .squad_manage {
-    font-size: 13px;
+  font-size: 13px;
 }
 .squad_members {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
 }
 .squad_member {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background-color: #121417;
-    border: 1px solid #303236;
-    border-radius: 14px;
-    padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #121417;
+  border: 1px solid #303236;
+  border-radius: 14px;
+  padding: 12px;
 }
 .squad_member img {
-    width: 43px;
-    height: 43px;
-    border-radius: 12px;
-    object-fit: cover;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  object-fit: cover;
 }
 .squad_member_info,
 .tournament_info {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 .squad_member_info strong,
 .tournament_info strong {
-    color: #fff;
-    font-size: 13px;
+  color: #fff;
+  font-size: 13px;
 }
 .member_online,
 .member_offline {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    margin-right: auto;
-    flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: auto;
+  flex-shrink: 0;
 }
 .member_online {
-    background-color: #21c58b;
+  background-color: #21c58b;
 }
 .member_offline {
-    background-color: #c92432;
+  background-color: #c92432;
 }
 .squad_tournament {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background-color: #121417;
-    border: 1px solid #303236;
-    border-radius: 15px;
-    padding: 15px;
-    margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #121417;
+  border: 1px solid #303236;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
 }
 .tournament_icon {
-    width: 42px;
-    height: 42px;
-    background-color: #342b19;
-    color: #e9b64c;
-    font-size: 20px;
+  width: 42px;
+  height: 42px;
+  background-color: #342b19;
+  color: #e9b64c;
+  font-size: 20px;
 }
 .tournament_icon i {
-    display: flex;
+  display: flex;
 }
 .tournament_info {
-    flex: 1;
+  flex: 1;
 }
 .tournament_status {
-    color: #fff;
-    font-size: 11px;
-    white-space: nowrap;
+  color: #fff;
+  font-size: 11px;
+  white-space: nowrap;
 }
 .achievements_header {
-    margin-bottom: 22px;
+  margin-bottom: 22px;
 }
 .achievements_header h3 {
-    margin-bottom: 6px;
+  margin-bottom: 6px;
 }
 .achievements_header p {
-    color: #999;
-    font-size: 12px;
-    margin: 0;
+  color: #999;
+  font-size: 12px;
+  margin: 0;
 }
 .achievements_link {
-    font-size: 13px;
+  font-size: 13px;
 }
 .achievements_list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
 }
 .achievement_item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background-color: #121417;
-    border: 1px solid #303236;
-    border-radius: 15px;
-    padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #121417;
+  border: 1px solid #303236;
+  border-radius: 15px;
+  padding: 14px;
 }
 .achievement_icon {
-    width: 43px;
-    height: 43px;
-    font-size: 19px;
+  width: 43px;
+  height: 43px;
+  font-size: 19px;
 }
 .achievement_gold {
-    background-color: #342b19;
-    color: #e9b64c;
+  background-color: #342b19;
+  color: #e9b64c;
 }
 .achievement_silver {
-    background-color: #292d35;
-    color: #b7c3d6;
+  background-color: #292d35;
+  color: #b7c3d6;
 }
 .achievement_bronze {
-    background-color: #38281f;
-    color: #d78a55;
+  background-color: #38281f;
+  color: #d78a55;
 }
 .achievement_red {
-    background-color: #3a2025;
-    color: #e53947;
+  background-color: #3a2025;
+  color: #e53947;
 }
 .achievement_info {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 .achievement_info strong {
-    color: #fff;
-    font-size: 13px;
+  color: #fff;
+  font-size: 13px;
 }
 .achievement_info span {
-    color: #999;
-    font-size: 14px;
+  color: #999;
+  font-size: 14px;
 }
 .wallet_header {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
 .wallet_header h3 {
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 }
 .wallet_header i {
-    color: #e53947;
-    font-size: 22px;
+  color: #e53947;
+  font-size: 22px;
 }
 .wallet_balance {
-    background-color: #292025;
-    border: 1px solid #633039;
-    border-radius: 16px;
-    padding: 20px;
-    text-align: center;
+  background-color: #292025;
+  border: 1px solid #633039;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
 }
 .wallet_balance span {
-    color: #aaa;
-    font-size: 13px;
+  color: #aaa;
+  font-size: 13px;
 }
 .wallet_balance h2 {
-    color: #fff;
-    font-size: 25px;
-    margin: 12px 0 0;
+  color: #fff;
+  font-size: 25px;
+  margin: 12px 0 0;
 }
 .wallet_balance small {
-    color: #aaa;
-    font-size: 12px;
+  color: #aaa;
+  font-size: 12px;
 }
 .wallet_details {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    margin: 22px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 22px 0;
 }
 .wallet_detail_item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 .wallet_detail_item span {
-    color: #999;
-    font-size: 13px;
+  color: #999;
+  font-size: 13px;
 }
 .wallet_detail_item strong {
-    color: #fff;
-    font-size: 13px;
+  color: #fff;
+  font-size: 13px;
 }
 .wallet_charge {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    background-color: #c92335;
-    color: #fff;
-    padding: 13px;
-    border-radius: 13px;
-    font-size: 14px;
-    transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #c92335;
+  color: #fff;
+  padding: 13px;
+  border-radius: 13px;
+  font-size: 14px;
+  transition: 0.3s;
 }
 .wallet_charge:hover {
-    background-color: #e53947;
-    color: #fff;
+  background-color: #e53947;
+  color: #fff;
 }
 .recent_header {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 .recent_header h3 {
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 }
 .recent_header a {
-    font-size: 12px;
+  font-size: 12px;
 }
 .recent_list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 .recent_item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background-color: #121417;
-    border: 1px solid #303236;
-    border-radius: 14px;
-    padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #121417;
+  border: 1px solid #303236;
+  border-radius: 14px;
+  padding: 12px;
 }
 .recent_icon {
-    width: 40px;
-    height: 40px;
-    background-color: #292025;
-    color: #e53947;
-    font-size: 19px;
+  width: 40px;
+  height: 40px;
+  background-color: #292025;
+  color: #e53947;
+  font-size: 19px;
 }
 .recent_info {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    flex: 1;
-    min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
 }
 .recent_info strong {
-    color: #fff;
-    font-size: 12px;
+  color: #fff;
+  font-size: 12px;
 }
 .recent_info span {
-    color: #999;
-    font-size: 14px;
+  color: #999;
+  font-size: 14px;
 }
 .recent_price {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 4px;
-    flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
 }
 .recent_price strong {
-    color: #fff;
-    font-size: 15px;
+  color: #fff;
+  font-size: 15px;
 }
 .recent_price span {
-    color: #999;
-    font-size: 14px;
+  color: #999;
+  font-size: 14px;
 }
 @media (max-width: 991px) {
   .profile_header_row {
@@ -3453,5 +3453,219 @@ edit page start
   }
   .recent_item {
     padding: 10px;
+  }
+}
+/* =========================
+   order detail page
+========================= */
+.order_history{
+  padding: 160px 0px 10px 0px;
+}
+.order_page_header,
+.order_filters,
+.order_top,
+.order_card,
+.order_actions {
+  display: flex;
+  align-items: center;
+}
+.order_page_header {
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+.order_page_title h1 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+.order_page_title p {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+.order_filters {
+  gap: 10px;
+  flex-shrink: 0;
+}
+.order_filter {
+  background-color: #1c1c1c;
+  border: 1px solid #303236;
+  border-radius: 30px;
+  color: #aaa;
+  padding: 11px 20px;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.order_filter {
+  background-color: #1c1c1c;
+  border: 1px solid #303236;
+  border-radius: 30px;
+  color: #aaa;
+  padding: 11px 20px;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.order_filter:hover {
+  color: #fff;
+  border-color: #e53947;
+}
+.order_filter.active {
+  background-color: #c92335;
+  border-color: #c92335;
+  color: #fff;
+}
+.orders_list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.order_card {
+  justify-content: space-between;
+  gap: 25px;
+  background-color: #1c1c1c;
+  border: 1px solid #303236;
+  border-radius: 27px;
+  padding: 30px;
+  transition: 0.3s;
+}
+.order_card:first-child {
+  border-color: #713039;
+}
+.order_info {
+  flex: 1;
+  min-width: 0;
+}
+.order_top {
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.order_code {
+  color: #fff;
+  font-size: 16px;
+  direction: ltr;
+}
+.order_status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.shipping_status {
+  background-color: #3a151b;
+  color: #e53947;
+}
+.completed_status {
+  background-color: #15332d;
+  color: #21c58b;
+}
+
+.order_date {
+  color: #999;
+  font-size: 12px;
+}
+.order_info h3 {
+  color: #fff;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0;
+}
+.order_actions {
+  gap: 25px;
+  flex-shrink: 0;
+}
+.order_price {
+  color: #e53947;
+  font-size: 17px;
+  white-space: nowrap;
+}
+.order_invoice {
+  background-color: #292b2e;
+  border: 1px solid #303236;
+  border-radius: 14px;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+.order_invoice:hover {
+  background-color: #c92335;
+  color: #fff;
+}
+@media (max-width: 991px) {
+  .order_page_header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .order_card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .order_actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 576px) {
+  .order_history {
+    padding: 30px 0 50px;
+  }
+  .order_page_header {
+    margin-bottom: 30px;
+  }
+  .order_page_title h1 {
+    font-size: 23px;
+  }
+  .order_page_title p {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+  .order_filters {
+    width: 100%;
+    gap: 7px;
+  }
+  .order_filter {
+    flex: 1;
+    padding: 10px 5px;
+    font-size: 11px;
+  }
+  .order_card {
+    padding: 20px;
+    border-radius: 20px;
+    gap: 20px;
+  }
+  .order_top {
+    gap: 8px;
+  }
+  .order_code {
+    font-size: 13px;
+  }
+  .order_status {
+    font-size: 10px;
+    padding: 5px 8px;
+  }
+  .order_date {
+    font-size: 11px;
+  }
+  .order_info h3 {
+    font-size: 14px;
+  }
+  .order_actions {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .order_price {
+    font-size: 14px;
+  }
+  .order_invoice {
+    padding: 10px 12px;
+    font-size: 11px;
   }
 }
