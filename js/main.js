@@ -26,3 +26,32 @@ filters.forEach(function (filter) {
     });
 
 });
+
+let quantities = document.querySelectorAll(".quantity-selector");
+
+quantities.forEach(function (selector) {
+
+    let buttons = selector.querySelectorAll("button");
+    let number = selector.querySelector("span");
+
+    buttons[0].addEventListener("click", function () {
+
+        let count = Number(number.textContent);
+
+        if (count > 1) {
+            count--;
+            number.textContent = count;
+        }
+
+    });
+
+    buttons[1].addEventListener("click", function () {
+
+        let count = Number(number.textContent);
+
+        count++;
+        number.textContent = count;
+
+    });
+
+});
