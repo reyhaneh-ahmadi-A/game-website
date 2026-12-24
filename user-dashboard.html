@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page | Nexora</title>
+    <!-- bootstrap icons css -->
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <!-- bootstarp -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- =========================
+         header Start
+    ===========================-->
+    <div class="header_stick">
+        <div class="custom_container">
+            <header>
+                <div class="row head_row">
+                    <div class="col-6 md:col-6 xl:col-2">
+                        <img src="img/logo.png" alt="site logo" class="header_logo">
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-7">
+                        <ul class="nav nav-underline desktop_nav">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">صفحه اصلی</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="about-us.html">درباره ما</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact-us.html">تماس با ما</a>
+                            </li>
+
+                            <!-- blog -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="blog.html">
+                                    وبلاگ
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li>
+                                        <a href="single-blog.html">وبلاگ تکی</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- shop -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="products.html">
+                                    فروشگاه
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="products.html">صفحه محصولات</a></li>
+                                    <li><a href="single-product.html">محصول تکی</a></li>
+                                    <li><a href="cart.html">سبد خرید</a></li>
+                                    <li><a href="checkout.html">تسویه حساب</a></li>
+                                </ul>
+                            </li>
+
+                            <!-- pages -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="#">
+                                    سایر صفحات
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="login-signup.html">ورود</a></li>
+                                    <li><a href="login-signup.html">ثبت نام</a></li>
+                                    <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                    <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                    <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                    <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                    <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                    <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                    <li><a href="faq.html">سوالات متداول</a></li>
+                                    <li><a href="terms.html">قوانین و مقررات</a></li>
+                                    <li><a href="404.html">ارور 404</a></li>
+                                </ul>
+                            </li>
+
+                        </ul>
+                        <!-- mobile menu start -->
+                        <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark"
+                            aria-labelledby="navbarToggleExternalContentLabel">
+                            <div class="drawer-header">
+                                <h5 class="drawer-title" id="navbarToggleExternalContentLabel">
+                                    <img src="img/logo.png" alt="">
+                                </h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="drawer-body">
+                                <ul class="mobile_menu">
+
+                                    <li class="mobile_m_item">
+                                        <a href="index.html">صفحه اصلی</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="about-us.html">درباره ما</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="contact-us.html">تماس با ما</a>
+                                    </li>
+
+                                    <!-- blog -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>وبلاگ</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="blog.html">صفحه وبلاگ</a></li>
+                                                <li><a href="single-blog.html">وبلاگ تکی</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- shop -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>فروشگاه</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="products.html">صفحه محصولات</a></li>
+                                                <li><a href="single-product.html">محصول تکی</a></li>
+                                                <li><a href="cart.html">سبد خرید</a></li>
+                                                <li><a href="checkout.html">تسویه حساب</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- other pages -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>سایر صفحات</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="login.html">ورود</a></li>
+                                                <li><a href="register.html">ثبت نام</a></li>
+                                                <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                                <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                                <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                                <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                                <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                                <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                                <li><a href="faq.html">سوالات متداول</a></li>
+                                                <li><a href="rules.html">قوانین و مقررات</a></li>
+                                                <li><a href="404.html">ارور 404</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </dialog>
+                        <nav class="navbar bg-body mobile_menu_btn" data-bs-theme="dark">
+                            <div class="container-fluid">
+                                <div class="mobile_menu_account">
+                                    <a href="account.html" class="user_icon">
+                                        <i class="bi bi-person"></i>
+                                    </a>
+                                    <button type="button" class="header_icon full_red_btn">
+                                        <a href="login-signup.html">
+                                            <i class="bi bi-person"></i>
+                                            حساب کاربری
+                                        </a>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </nav>
+                        <!-- end of mobile menu -->
+                    </div>
+                    <div class="col-6 md:col-6 xl:col-3 text-end desktop_actions">
+                        <a href="cart.html" class="header_icon help_icon">
+                            <i class="bi bi-basket"></i> سبد خرید
+                        </a>
+                        <button type="button" class="header_icon full_red_btn">
+                            <a href="login-signup.html">
+                                <i class="bi bi-person"></i>
+                                حساب کاربری
+                            </a>
+                        </button>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </div>
+    <!-- =========================
+         hero Start
+        ===========================-->
+    <div class="pages_hero_section">
+        <div class="custom_container">
+            <div class="row profile_header_row">
+                <div class="lg:col-8">
+                    <div class="profile_user">
+                        <div class="profile_avatar">
+                            <img src="img/playerthree.png" alt="تصویر پروفایل کاربر">
+                        </div>
+                        <div class="profile_user_info">
+                            <div class="profile_user_top">
+                                <h2>آرمین راد</h2>
+                                <span class="profile_username">
+                                    @GAmeGoer_2006
+                                </span>
+                                <span class="profile_vip">
+                                    عضو VIP · رتبه ۱ باشگاه
+                                </span>
+                            </div>
+                            <p class="profile_user_desc">
+                                بازیکن Valorant و CS2
+                                <span>•</span>
+                                ۴۰ برد در لیگ‌های نکـسورا
+                            </p>
+                            <div class="profile_level">
+                                <span class="profile_level_text">
+                                    سطح ۲۴
+                                </span>
+                                <div class="profile_progress">
+                                    <div class="profile_progress_bar"></div>
+                                </div>
+                                <div class="profile_xp">
+                                    <span>۲,۸۵۰</span>
+                                    /
+                                    <span>۳,۰۰۰ XP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-4">
+                    <div class="profile_actions">
+
+                        <a href="#" class="profile_btn full_red_btn">
+                            <i class="bi bi-calendar-plus"></i>
+                            رزرو سانس جدید
+                        </a>
+
+                        <a href="#" class="profile_btn profile_btn_logout">
+                            <i class="bi bi-box-arrow-right"></i>
+                            خروج
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- =========================
+         page content start
+        ===========================-->
+    <div class="profile_content">
+        <div class="custom_container">
+            <div class="row profile_row">
+                <!-- main -->
+                <div class="lg:col-8 profile_main">
+                    <!-- reserve card -->
+                    <div class="active_reservation profile_card">
+                        <div class="reservation_header">
+                            <div class="reservation_status">
+                                <span>رزرو فعال امشب</span>
+                                <span class="reservation_code">#NX-8492</span>
+                            </div>
+                            <span class="reservation_countdown">
+                                شروع تا ۲ ساعت و ۱۵ دقیقه دیگر
+                            </span>
+                        </div>
+                        <div class="reservation_body">
+                            <div class="reservation_image">
+                                <img src="img/pexels-yankrukov-9072320.jpg" alt="اتاق VIP نکـسورا">
+                            </div>
+                            <div class="reservation_details">
+                                <h3 class="card_title">اتاق اختصاصی VIP شماره ۲ – PlayStation 5</h3>
+                                <div class="reservation_info">
+                                    <div class="reservation_info_item">
+                                        <span>زمان سانس</span>
+                                        <strong>امروز ۲۰:۰۰ تا ۲۲:۰۰</strong>
+                                    </div>
+                                    <div class="reservation_info_item">
+                                        <span>تعداد نفرات</span>
+                                        <strong>۴ بازیکن</strong>
+                                    </div>
+                                    <div class="reservation_info_item">
+                                        <span>کد ورود کیت</span>
+                                        <strong class="reservation_entry_code">482-910</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- gaming squad -->
+                    <div class="profile_squad profile_card">
+                        <div class="squad_header">
+                            <div>
+                                <h3 class="card_title">اسکواد و تورنمنت های من</h3>
+                                <p>هم‌تیمی‌ها و رقابت‌های شما</p>
+                            </div>
+
+                            <a href="#" class="squad_manage">
+                                مدیریت اسکواد
+                                <i class="bi bi-arrow-left"></i>
+                            </a>
+                        </div>
+                        <div class="squad_members">
+                            <div class="squad_member">
+                                <img src="img/playerCard1.webp" alt="عضو اسکواد">
+                                <div class="squad_member_info">
+                                    <strong>آرمین راد</strong>
+                                    <span>رهبر تیم</span>
+                                </div>
+                                <span class="member_online"></span>
+                            </div>
+                            <div class="squad_member">
+                                <img src="img/playerCard2.webp" alt="عضو اسکواد">
+                                <div class="squad_member_info">
+                                    <strong>محمد رضایی</strong>
+                                    <span>آنلاین</span>
+                                </div>
+                                <span class="member_online"></span>
+                            </div>
+                            <div class="squad_member">
+                                <img src="img/playerone.webp" alt="عضو اسکواد">
+                                <div class="squad_member_info">
+                                    <strong>علی کریمی</strong>
+                                    <span>آفلاین</span>
+                                </div>
+                                <span class="member_offline"></span>
+                            </div>
+                            <div class="squad_member">
+                                <img src="img/playertwo.jpg" alt="عضو اسکواد">
+                                <div class="squad_member_info">
+                                    <strong>پارسا احمدی</strong>
+                                    <span>آنلاین</span>
+                                </div>
+                                <span class="member_online"></span>
+                            </div>
+                        </div>
+                        <div class="squad_tournament">
+
+                            <div class="tournament_icon icon_box_dash">
+                                <i class="bi bi-trophy"></i>
+                            </div>
+
+                            <div class="tournament_info">
+                                <strong>لیگ هفتگی Valorant</strong>
+                                <span>مرحله نیمه‌نهایی · جمعه ۲۸ آذر</span>
+                            </div>
+
+                            <div class="tournament_status">
+                                در حال رقابت
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Achievements  -->
+                    <div class="profile_achievements profile_card">
+                        <div class="achievements_header">
+                            <div>
+                                <h3 class="card_title">مدال‌ها و دستاوردهای من</h3>
+                                <p>افتخاراتی که در نکـسورا کسب کرده‌اید</p>
+                            </div>
+
+                            <a href="#" class="achievements_link">
+                                مشاهده همه
+                                <i class="bi bi-arrow-left"></i>
+                            </a>
+                        </div>
+                        <div class="achievements_list">
+
+                            <div class="achievement_item">
+                                <div class="achievement_icon achievement_gold icon_box_dash">
+                                    <i class="bi bi-trophy-fill"></i>
+                                </div>
+
+                                <div class="achievement_info">
+                                    <strong>قهرمان مسابقات Valorant</strong>
+                                    <span>رتبه اول لیگ هفتگی · آبان ۱۴۰۵</span>
+                                </div>
+                            </div>
+
+                            <div class="achievement_item">
+                                <div class="achievement_icon achievement_silver icon_box_dash">
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="achievement_info">
+                                    <strong>بازیکن حرفه‌ای</strong>
+                                    <span>ثبت ۴۰ برد در مسابقات</span>
+                                </div>
+                            </div>
+
+                            <div class="achievement_item">
+                                <div class="achievement_icon achievement_bronze icon_box_dash">
+                                    <i class="bi bi-lightning-charge-fill"></i>
+                                </div>
+
+                                <div class="achievement_info">
+                                    <strong>حضور همیشگی</strong>
+                                    <span>۱۰ رزرو موفق در نکـسورا</span>
+                                </div>
+                            </div>
+
+                            <div class="achievement_item">
+                                <div class="achievement_icon achievement_red icon_box_dash">
+                                    <i class="bi bi-fire"></i>
+                                </div>
+
+                                <div class="achievement_info">
+                                    <strong>بازیکن وفادار</strong>
+                                    <span>بیش از ۶ ماه عضویت فعال</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="lg:col-4 profile_sidebar">
+                    <div class="profile_wallet profile_card">
+                        <div class="wallet_header">
+                            <h3 class="card_title">کیف پول من</h3>
+                            <i class="bi bi-wallet2"></i>
+                        </div>
+                        <div class="wallet_balance">
+                            <span>موجودی قابل استفاده</span>
+                            <h2>۱,۲۵۰,۰۰۰ <small>تومان</small></h2>
+                        </div>
+                        <div class="wallet_details">
+
+                            <div class="wallet_detail_item">
+                                <span>اعتبار هدیه</span>
+                                <strong>۲۵۰,۰۰۰ تومان</strong>
+                            </div>
+
+                            <div class="wallet_detail_item">
+                                <span>اعتبار اصلی</span>
+                                <strong>۱,۰۰۰,۰۰۰ تومان</strong>
+                            </div>
+                        </div>
+                        <a href="#" class="wallet_charge">
+                            <i class="bi bi-plus-circle"></i>
+                            افزایش موجودی
+                        </a>
+                    </div>
+                    <div class="recent_reservations profile_card">
+                        <div class="recent_header">
+                            <h3 class="card_title">سانس‌های اخیر</h3>
+
+                            <a href="#">
+                                مشاهده همه
+                                <i class="bi bi-arrow-left"></i>
+                            </a>
+                        </div>
+                        <div class="recent_list">
+                            <div class="recent_item">
+
+                                <div class="recent_icon icon_box_dash">
+                                    <i class="bi bi-controller"></i>
+                                </div>
+
+                                <div class="recent_info">
+                                    <strong>PlayStation 5 VIP</strong>
+                                    <span>۲۵ آذر ۱۴۰۵ · ۱۸:۰۰ تا ۲۰:۰۰</span>
+                                </div>
+
+                                <div class="recent_price">
+                                    <strong>۱۸۰,۰۰۰</strong>
+                                    <span>تومان</span>
+                                </div>
+
+                            </div>
+                            <div class="recent_item">
+
+                                <div class="recent_icon icon_box_dash">
+                                    <i class="bi bi-pc-display"></i>
+                                </div>
+
+                                <div class="recent_info">
+                                    <strong>Gaming PC Pro</strong>
+                                    <span>۲۲ آذر ۱۴۰۵ · ۱۶:۰۰ تا ۱۸:۰۰</span>
+                                </div>
+
+                                <div class="recent_price">
+                                    <strong>۱۲۰,۰۰۰</strong>
+                                    <span>تومان</span>
+                                </div>
+
+                            </div>
+                            <div class="recent_item">
+
+                                <div class="recent_icon icon_box_dash">
+                                    <i class="bi bi-controller"></i>
+                                </div>
+
+                                <div class="recent_info">
+                                    <strong>PlayStation 5</strong>
+                                    <span>۱۹ آذر ۱۴۰۵ · ۲۰:۰۰ تا ۲۲:۰۰</span>
+                                </div>
+
+                                <div class="recent_price">
+                                    <strong>۱۵۰,۰۰۰</strong>
+                                    <span>تومان</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- =========================
+         footer Start
+        ===========================-->
+        <div class="footer text-center desktop_footer">
+            <div class="custom_container">
+                <div class="row contact_info">
+                    <div class="col-4">
+                        <img src="img/icons8-phone-48(1).png" alt="Phone" class="footer_contact_icon">
+                        <p class="contact_content">09123456789</p>
+                    </div>
+                    <div class="col-4">
+                        <img src="img/icons8-email-48(1).png" alt="Email" class="footer_contact_icon">
+                        <p class="contact_content">nexora@gmail.com</p>
+                    </div>
+                    <div class="col-4">
+                        <img src="img/icons8-location-48(1).png" alt="Location" class="footer_contact_icon">
+                        <p class="contact_content">ایران قم</p>
+                    </div>
+                </div>
+                <div class="row m_top">
+                    <div class="col-3">
+                        <img src="img/footer_logo.png" alt="" class="footer_logo">
+                        <p class="footer_desc">
+                            پلتفرم تخصصی گیمینگ، رزرو آنلاین کنسول و سیستم‌های Esports و برگزاری تورنمنت‌های حرفه‌ای در
+                            ایران.
+                        </p>
+                    </div>
+                    <div class="col-2">
+                        <div class="footer_column">
+                            <h4>درباره ما</h4>
+                            <a href="#">داستان ما</a>
+                            <a href="#">ثبت شکایات</a>
+                            <a href="contact-us.html">تماس با ما</a>
+                            <a href="#">قوانین و مقررات</a>
+                        </div>
+
+                    </div>
+                    <div class="col-2">
+                        <div class="footer_column">
+                            <h4>راهنما</h4>
+                            <a href="#">نحوه ثبت سفارش</a>
+                            <a href="#">آموزش ثبت نام</a>
+                            <a href="#">مدت زمان دریافت سفارش</a>
+                        </div>
+
+                    </div>
+                    <div class="col-2">
+                        <div class="footer_column">
+                            <h4>دسته بندی محبوب</h4>
+                            <a href="#">گیفت کارت استیم</a>
+                            <a href="#">گیفت کارت پلی استیشن</a>
+                            <a href="#">بازی های موبایل</a>
+                        </div>
+
+                    </div>
+                    <div class="col-3">
+                        <div class="footer_column newsletter_section">
+                            <h4>عضویت</h4>
+                            <form class="newsletter">
+                                <input type="email" placeholder="ایمیل خود را وارد کنید ...">
+                                <button type="submit">
+                                    <img src="img/icons8-arrow-left-24.png" alt="">
+                                </button>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <p class="copyright">تمامی حقوق سایت متعلق به کافه گیم نکســورا می باشد .</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- mobile footer -->
+        <div class="mobile_footer">
+            <div class="mobile_footer_logo">
+                <img src="img/footer_logo.png" alt="Nexora">
+                <p>پلتفرم تخصصی گیمینگ و رزرو آنلاین</p>
+            </div>
+
+            <div class="mobile_footer_contact">
+                <div>
+                    <span>شماره تماس</span>
+                    <p>09123456789</p>
+                </div>
+
+                <div>
+                    <span>آدرس ایمیل</span>
+                    <p>nexora@gmail.com</p>
+                </div>
+
+                <div>
+                    <span>موقعیت مکانی</span>
+                    <p>ایران، قم</p>
+                </div>
+            </div>
+
+            <div class="mobile_footer_social">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-telegram"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+                <a href="#"><i class="bi bi-pinterest"></i></a>
+            </div>
+
+            <div class="mobile_footer_links">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="blog.html">وبلاگ</a>
+                <a href="about-us.html">درباره ما</a>
+                <a href="contact-us.html">تماس با ما</a>
+            </div>
+
+            <p class="mobile_copyright">
+                تمامی حقوق سایت متعلق به کافه گیم نکــسورا می‌باشد.
+            </p>
+        </div>
+        <!-- jquery -->
+        <script src="js/jquery.js"></script>
+        <!-- bootstrap js -->
+        <script src="js/bootstrap.js" type="module"></script>
+        <!-- main js -->
+        <script src="js/main.js"></script>
+</body>
+
+</html>
