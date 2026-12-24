@@ -26,3 +26,27 @@ filters.forEach(function (filter) {
     });
 
 });
+// ============== products page ================//
+let productFilters = document.querySelectorAll(".product_filter");
+let products = document.querySelectorAll(".product_item");
+let productsCount = document.querySelector("#products_count");
+productFilters.forEach(function (filter) {
+    filter.addEventListener("click", function () {
+        productFilters.forEach(function (item) {
+            item.classList.remove("active");
+        });
+        filter.classList.add("active");
+        let category = filter.getAttribute("data-filter");
+        let count = 0;
+        products.forEach(function (product) {
+            let productCategory = product.getAttribute("data-category");
+            if (category === "all" || category === productCategory) {
+                product.classList.remove("hide");
+                count++;
+            } else {
+                product.classList.add("hide");
+            }
+        });
+        productsCount.textContent = new Intl.NumberFormat("fa-IR").format(count);
+    });
+});
