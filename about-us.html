@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexora AboutUs</title>
+    <title>About Us | Nexora</title>
     <!-- bootstrap icons css -->
     <link rel="stylesheet" href="css/bootstrap-icons.min.css">
     <!-- bootstarp -->
@@ -24,23 +24,71 @@
                     <div class="col-6 md:col-6 xl:col-2">
                         <img src="img/logo.png" alt="site logo" class="header_logo">
                     </div>
-                    <div class="col-6 md:col-6 xl:col:7">
+                    <div class="col-6 md:col-6 xl:col-7">
                         <ul class="nav nav-underline desktop_nav">
+
                             <li class="nav-item">
-                                <a class="nav-link" aria-current="page" href="index.html">صفحه اصلی</a>
+                                <a class="nav-link active" href="index.html">صفحه اصلی</a>
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link active" href="about-us.html">درباره ما</a>
+                                <a class="nav-link" href="about-us.html">درباره ما</a>
                             </li>
+
                             <li class="nav-item">
                                 <a class="nav-link" href="contact-us.html">تماس با ما</a>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="blog.html">وبلاگ</a>
+
+                            <!-- blog -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="blog.html">
+                                    وبلاگ
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li>
+                                        <a href="single-blog.html">وبلاگ تکی</a>
+                                    </li>
+                                </ul>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="single-blog.html">وبلاگ تکی</a>
+                            <!-- shop -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="products.html">
+                                    فروشگاه
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="products.html">صفحه محصولات</a></li>
+                                    <li><a href="single-product.html">محصول تکی</a></li>
+                                    <li><a href="cart.html">سبد خرید</a></li>
+                                    <li><a href="checkout.html">تسویه حساب</a></li>
+                                </ul>
                             </li>
+
+                            <!-- pages -->
+                            <li class="nav-item dropdown_menu">
+                                <a class="nav-link" href="#">
+                                    سایر صفحات
+                                    <i class="bi bi-chevron-down"></i>
+                                </a>
+
+                                <ul class="submenu">
+                                    <li><a href="login-signup.html">ورود</a></li>
+                                    <li><a href="login-signup.html">ثبت نام</a></li>
+                                    <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                    <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                    <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                    <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                    <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                    <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                    <li><a href="faq.html">سوالات متداول</a></li>
+                                    <li><a href="terms.html">قوانین و مقررات</a></li>
+                                    <li><a href="404.html">ارور 404</a></li>
+                                </ul>
+                            </li>
+
                         </ul>
                         <!-- mobile menu start -->
                         <dialog class="drawer drawer-top" id="navbarToggleExternalContent" data-bs-theme="dark"
@@ -54,11 +102,66 @@
                             </div>
                             <div class="drawer-body">
                                 <ul class="mobile_menu">
-                                    <li class="mobile_m_item"><a href="index.html">صفحه اصلی</a></li>
-                                    <li class="mobile_m_item"><a href="about-us.html">درباره ما</a></li>
-                                    <li class="mobile_m_item"><a href="contact-us.html">تماس با ما</a></li>
-                                    <li class="mobile_m_item"><a href="blog.html">وبلاگ</a></li>
-                                    <li class="mobile_m_item"><a href="single-blog.html">وبلاگ تکی</a></li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="index.html">صفحه اصلی</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="about-us.html">درباره ما</a>
+                                    </li>
+
+                                    <li class="mobile_m_item">
+                                        <a href="contact-us.html">تماس با ما</a>
+                                    </li>
+
+                                    <!-- blog -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>وبلاگ</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="blog.html">صفحه وبلاگ</a></li>
+                                                <li><a href="single-blog.html">وبلاگ تکی</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- shop -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>فروشگاه</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="products.html">صفحه محصولات</a></li>
+                                                <li><a href="single-product.html">محصول تکی</a></li>
+                                                <li><a href="cart.html">سبد خرید</a></li>
+                                                <li><a href="checkout.html">تسویه حساب</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
+                                    <!-- other pages -->
+                                    <li class="mobile_m_item">
+                                        <details>
+                                            <summary>سایر صفحات</summary>
+
+                                            <ul class="mobile_submenu">
+                                                <li><a href="login.html">ورود</a></li>
+                                                <li><a href="register.html">ثبت نام</a></li>
+                                                <li><a href="user-dashboard.html">داشبورد کاربر</a></li>
+                                                <li><a href="admin-dashboard.html">داشبورد مدیر</a></li>
+                                                <li><a href="edit-profile.html">ویرایش اطلاعات کاربر</a></li>
+                                                <li><a href="orders.html">تاریخ ثبت سفارش ها</a></li>
+                                                <li><a href="payment-success.html">پرداخت موفق</a></li>
+                                                <li><a href="payment-failed.html">پرداخت ناموفق</a></li>
+                                                <li><a href="faq.html">سوالات متداول</a></li>
+                                                <li><a href="rules.html">قوانین و مقررات</a></li>
+                                                <li><a href="404.html">ارور 404</a></li>
+                                            </ul>
+                                        </details>
+                                    </li>
+
                                 </ul>
                             </div>
                         </dialog>
@@ -68,11 +171,12 @@
                                     <a href="account.html" class="user_icon">
                                         <i class="bi bi-person"></i>
                                     </a>
-                                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
-                                        data-bs-target="#navbarToggleExternalContent"
-                                        aria-controls="navbarToggleExternalContent" aria-label="Toggle navigation">
-                                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
-                                    </button>
+                                    <button type="button" class="header_icon full_red_btn">
+                            <a href="login-signup.html">
+                                <i class="bi bi-person"></i>
+                                حساب کاربری
+                            </a>
+                        </button>
                                 </div>
 
                             </div>
@@ -80,18 +184,19 @@
                         <!-- end of mobile menu -->
                     </div>
                     <div class="col-6 md:col-6 xl:col-3 text-end desktop_actions">
-                        <a href="#" class="header_icon help_icon">
-                            <i class="bi bi-question-circle"></i> راهنمایی
+                        <a href="cart.html" class="header_icon help_icon">
+                            <i class="bi bi-basket"></i> سبد خرید
                         </a>
                         <button type="button" class="header_icon full_red_btn">
-                            <i class="bi bi-person"></i>
-                            حساب کاربری
+                            <a href="login-signup.html">
+                                <i class="bi bi-person"></i>
+                                حساب کاربری
+                            </a>
                         </button>
                     </div>
                 </div>
             </header>
         </div>
-    </div>
     </div>
     <!-- =========================
          Hero section Start
@@ -119,69 +224,69 @@
     <!-- =========================
          about section Start
         ===========================-->
-        <div class="container about_page_section">
-            <div class="row align-items-center">
-                <div class="col-12 col-md-6">
-                    <h2 class="section_title">درباره نکســورا</h2>
-                    <h5 class="section_desc">ما اینجاییم تا تجربه‌ای متفاوت از دنیای گیمینگ برای شما بسازیم.</h5>
-                    <p class="about_desc m_top">ما در گیم‌نت خود فضایی حرفه‌ای و دوستانه برای علاقه‌مندان به بازی‌های
-                        ویدیویی فراهم کرده‌ایم. از رقابت‌های هیجان‌انگیز و بازی‌های گروهی گرفته تا تجربه جدیدترین عناوین
-                        روز، همه‌چیز اینجاست تا لحظاتی پر از سرگرمی، هیجان و خاطرات فراموش‌نشدنی را تجربه کنید. هدف ما ساختن
-                        دنیایی است که در آن هر گیمر، بخشی از یک جامعه پرانرژی باشد. </p>
-                </div>
-                <div class="col-12 col-md-6 about-btn">
-                    <img class="about_img" src="img/aboutpage.jpg">
-                </div>
+    <div class="container about_page_section">
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <h2 class="section_title">درباره نکســورا</h2>
+                <h5 class="section_desc">ما اینجاییم تا تجربه‌ای متفاوت از دنیای گیمینگ برای شما بسازیم.</h5>
+                <p class="about_desc m_top">ما در گیم‌نت خود فضایی حرفه‌ای و دوستانه برای علاقه‌مندان به بازی‌های
+                    ویدیویی فراهم کرده‌ایم. از رقابت‌های هیجان‌انگیز و بازی‌های گروهی گرفته تا تجربه جدیدترین عناوین
+                    روز، همه‌چیز اینجاست تا لحظاتی پر از سرگرمی، هیجان و خاطرات فراموش‌نشدنی را تجربه کنید. هدف ما ساختن
+                    دنیایی است که در آن هر گیمر، بخشی از یک جامعه پرانرژی باشد. </p>
+            </div>
+            <div class="col-12 col-md-6 about-btn">
+                <img class="about_img" src="img/aboutpage.jpg">
             </div>
         </div>
-    
-        <div class="about_badges">
-            <div class="container">
-                <div class="row text-center g-3">
-        
-                    <div class="col-6 lg:col-3">
-                        <div class="single_badge">
-                            <div class="about_icon">
-                                <i class="bi bi-trophy-fill"></i>
-                            </div>
-                            <h2>+۲۰۰</h2>
-                            <h5>تورنمنت‌های برگزارشده</h5>
+    </div>
+
+    <div class="about_badges">
+        <div class="container">
+            <div class="row text-center g-3">
+
+                <div class="col-6 lg:col-3">
+                    <div class="single_badge">
+                        <div class="about_icon">
+                            <i class="bi bi-trophy-fill"></i>
                         </div>
+                        <h2>+۲۰۰</h2>
+                        <h5>تورنمنت‌های برگزارشده</h5>
                     </div>
-        
-                    <div class="col-6 lg:col-3">
-                        <div class="single_badge">
-                            <div class="about_icon">
-                                <i class="bi bi-star-fill"></i>
-                            </div>
-                            <h2>4.85</h2>
-                            <h5>امتیاز رضایت کاربران</h5>
-                        </div>
-                    </div>
-        
-                    <div class="col-6 lg:col-3">
-                        <div class="single_badge">
-                            <div class="about_icon">
-                                <i class="bi bi-people-fill"></i>
-                            </div>
-                            <h2>+۵۰۰ هزار</h2>
-                            <h5>ساعت بازی و بازیکنان فعال</h5>
-                        </div>
-                    </div>
-        
-                    <div class="col-6 lg:col-3">
-                        <div class="single_badge">
-                            <div class="about_icon">
-                                <i class="bi bi-controller"></i>
-                            </div>
-                            <h2>200+</h2>
-                            <h5>تورنمنت‌های برگزارشده</h5>
-                        </div>
-                    </div>
-        
                 </div>
+
+                <div class="col-6 lg:col-3">
+                    <div class="single_badge">
+                        <div class="about_icon">
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h2>4.85</h2>
+                        <h5>امتیاز رضایت کاربران</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 lg:col-3">
+                    <div class="single_badge">
+                        <div class="about_icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+                        <h2>+۵۰۰ هزار</h2>
+                        <h5>ساعت بازی و بازیکنان فعال</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 lg:col-3">
+                    <div class="single_badge">
+                        <div class="about_icon">
+                            <i class="bi bi-controller"></i>
+                        </div>
+                        <h2>200+</h2>
+                        <h5>تورنمنت‌های برگزارشده</h5>
+                    </div>
+                </div>
+
             </div>
         </div>
+    </div>
     <div class="container about_page_section">
         <div class="row align-items-center">
             <div class="col-12 col-md-6"><img class="about_img" src="img/about-us.png"></div>

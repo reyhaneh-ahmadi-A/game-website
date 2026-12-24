@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexora Edit profile</title>
+    <title>Edit Profile | Nexora</title>
     <!-- bootstrap icons css -->
     <link rel="stylesheet" href="css/bootstrap-icons.min.css">
     <!-- bootstarp -->
@@ -18,7 +18,7 @@
          header Start
     ===========================-->
     <div class="header_stick">
-        <div class="container">
+        <div class="custom_container">
             <header>
                 <div class="row justify-content-between align-items-center">
                     <div class="col-6 md:col-6 xl:col-3 text-start">
@@ -39,102 +39,103 @@
     <!-- =========================
          edit section Start
     ===========================-->
+    <div class="custom_container">
+        <div class="edit_section">
+            <div class="edit_text">
+                <h2>
+                    ویرایش اطلاعات کاربری
+                </h2>
+            </div>
+            <div class="form edit_form col-12 lg:col-9 xl-col-7">
 
-    <div class="edit_section">
-        <div class="edit_text">
-            <h2>
-                ویرایش اطلاعات کاربری
-            </h2>
-        </div>
-        <div class="form edit_form col-12 lg:col-9 xl-col-7">
-
-            <div class="m_top">
-                <div class="row m_top">
-                    <div class="col-4  sm:col-3 md:col-2  edit_pic">
-                        <img src="img/playerthree.png" alt="آواتار کاربر" class="edit_pic">
-                    </div>
-                    <div class="col-8 sm:col-9 md:col-10 justify-content-center text-end align-items-start d-flex flex-column">
-                        <h3>تصویر پروفایل و گیمرتگ</h3>
-                        <div class="row align-items-center flex-nowrap">
-                            <button class=" pic_btn">تغییر تصویر</button>
-                            <h5 class=" pic_text  d-flex mb-0">حداکثر 2 مگابایت (PNG, JPG)</h5>
+                <div class="m_top">
+                    <div class="row m_top">
+                        <div class="col-4  sm:col-3 md:col-2  edit_pic">
+                            <img src="img/playerthree.png" alt="آواتار کاربر" class="edit_pic">
+                        </div>
+                        <div
+                            class="col-8 sm:col-9 md:col-10 justify-content-center text-end align-items-start d-flex flex-column">
+                            <h3>تصویر پروفایل و گیمرتگ</h3>
+                            <div class="row align-items-center flex-nowrap">
+                                <button class=" pic_btn">تغییر تصویر</button>
+                                <h5 class=" pic_text  d-flex mb-0">حداکثر 2 مگابایت (PNG, JPG)</h5>
+                            </div>
                         </div>
                     </div>
                 </div>
+
+                <form>
+
+                    <div class="m_top contact_input contact_input2 border_b">
+
+                        <div class="col-12 mb-3">
+                            <label for="name" class="form-label">
+                                نام و نام خانوادگی
+                            </label>
+
+                            <input type="text" class="form-control" id="name" value="سارا کیانی">
+                        </div>
+
+                        <div class="col-12 mb-3">
+                            <label for="nickname" class="form-label">
+                                گیمرتگ (Nickname)
+                            </label>
+
+                            <input type="text" class="form-control" id="nickname" value="sun_fighter ...">
+                        </div>
+
+                    </div>
+
+                    <div class="m_top contact_input contact_input2">
+
+                        <div class="col-12">
+                            <label for="telphon" class="form-label">
+                                شماره موبایل
+                            </label>
+
+                            <input type="tel" class="form-control" id="telphon" value="09123564478">
+                        </div>
+
+                        <div class="col-12 mb-3">
+                            <label for="game" class="form-label">
+                                ایمیل
+                            </label>
+
+                            <input type="text" class="form-control" id="game" value="sara_sun@gmail.com">
+                        </div>
+
+                    </div>
+
+                    <div class="m_top contact_input contact_input2">
+
+                        <div class="col-12 md:col-6 mb-3">
+                            <label for="telphon" class="form-label">
+                                آیدی Discord
+                            </label>
+
+                            <input type="tel" class="form-control" id="telphon" value="phantom_ir#2049">
+                        </div>
+
+                        <div class="col-12 md:col-6 mb-3">
+                            <label for="game" class="form-label">
+                                بازی اصلی
+                            </label>
+
+                            <input type="text" class="form-control" id="game" value="GTA6 ...">
+                        </div>
+
+                    </div>
+
+                    <div class="justify-content-end d-flex border_b m_top">
+                        <button class="contact_btn edit_btn" type="button">
+                            ذخیره تغییرات پروفایل
+                        </button>
+                    </div>
+
+                </form>
             </div>
-
-            <form>
-
-                <div class="m_top contact_input contact_input2 border_b">
-
-                    <div class="col-12 md:col-6 mb-3">
-                        <label for="name" class="form-label">
-                            نام و نام خانوادگی
-                        </label>
-
-                        <input type="text" class="form-control" id="name" value="سارا کیانی">
-                    </div>
-
-                    <div class="col-12 md:col-6 mb-3">
-                        <label for="nickname" class="form-label">
-                            گیمرتگ (Nickname)
-                        </label>
-
-                        <input type="text" class="form-control" id="nickname" value="sun_fighter ...">
-                    </div>
-
-                </div>
-
-                <div class="m_top contact_input contact_input2">
-
-                    <div class="col-12 md:col-6 mb-3">
-                        <label for="telphon" class="form-label">
-                            شماره موبایل
-                        </label>
-
-                        <input type="tel" class="form-control" id="telphon" value="09123564478">
-                    </div>
-
-                    <div class="col-12 md:col-6 mb-3">
-                        <label for="game" class="form-label">
-                            ایمیل
-                        </label>
-
-                        <input type="text" class="form-control" id="game" value="sara_sun@gmail.com">
-                    </div>
-
-                </div>
-
-                <div class="m_top contact_input contact_input2">
-
-                    <div class="col-12 md:col-6 mb-3">
-                        <label for="telphon" class="form-label">
-                            آیدی Discord
-                        </label>
-
-                        <input type="tel" class="form-control" id="telphon" value="phantom_ir#2049">
-                    </div>
-
-                    <div class="col-12 md:col-6 mb-3">
-                        <label for="game" class="form-label">
-                            بازی اصلی
-                        </label>
-
-                        <input type="text" class="form-control" id="game" value="GTA6 ...">
-                    </div>
-
-                </div>
-
-                <div class="justify-content-end d-flex border_b m_top">
-                    <button class="contact_btn edit_btn" type="button">
-                        ذخیره تغییرات پروفایل
-                    </button>
-                </div>
-
-            </form>
         </div>
     </div>
-
     <!-- =========================
          footer Start
     ===========================-->
